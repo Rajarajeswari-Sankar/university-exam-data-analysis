@@ -1,0 +1,401 @@
+Issue_ID,Result_ID,Issue_Type,Field,Raw_Value,Recommended_Action,Cleaned_Value
+ISS00001,RES012918,Missing mark,Marks,81.1,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00002,RES002040,Missing mark,Marks,47.1,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00003,RES017419,Missing mark,Marks,79.8,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00004,RES005997,Missing mark,Marks,52.2,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00005,RES013061,Missing mark,Marks,67.8,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00006,RES010993,Missing mark,Marks,57.3,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00007,RES007514,Missing mark,Marks,67.9,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00008,RES013365,Missing mark,Marks,81.1,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00009,RES010799,Missing mark,Marks,53.1,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00010,RES021300,Missing mark,Marks,39.5,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00011,RES015550,Missing mark,Marks,88.8,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00012,RES021225,Missing mark,Marks,71.5,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00013,RES015853,Missing mark,Marks,49.4,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00014,RES007409,Missing mark,Marks,65.4,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00015,RES012404,Missing mark,Marks,62.9,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00016,RES003156,Missing mark,Marks,45.2,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00017,RES009858,Missing mark,Marks,72.3,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00018,RES018834,Missing mark,Marks,55.0,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00019,RES000111,Missing mark,Marks,46.1,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00020,RES000523,Missing mark,Marks,74.6,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00021,RES023801,Missing mark,Marks,63.4,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00022,RES012412,Missing mark,Marks,50.2,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00023,RES001547,Missing mark,Marks,55.1,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00024,RES012384,Missing mark,Marks,73.6,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00025,RES002301,Missing mark,Marks,44.2,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00026,RES012307,Missing mark,Marks,68.5,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00027,RES024686,Missing mark,Marks,72.6,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00028,RES006445,Missing mark,Marks,56.4,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00029,RES020776,Missing mark,Marks,52.1,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00030,RES010314,Missing mark,Marks,51.6,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00031,RES018871,Missing mark,Marks,66.2,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00032,RES024198,Missing mark,Marks,42.8,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00033,RES006709,Missing mark,Marks,47.8,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00034,RES002121,Missing mark,Marks,65.8,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00035,RES014831,Missing mark,Marks,65.1,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00036,RES007744,Missing mark,Marks,61.6,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00037,RES011461,Missing mark,Marks,75.2,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00038,RES011720,Missing mark,Marks,66.6,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00039,RES000495,Missing mark,Marks,76.0,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00040,RES003033,Missing mark,Marks,42.1,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00041,RES012138,Missing mark,Marks,59.1,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00042,RES024210,Missing mark,Marks,72.2,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00043,RES008043,Missing mark,Marks,74.6,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00044,RES005716,Missing mark,Marks,76.1,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00045,RES016991,Missing mark,Marks,54.0,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00046,RES013076,Missing mark,Marks,86.0,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00047,RES014733,Missing mark,Marks,65.2,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00048,RES022960,Missing mark,Marks,61.5,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00049,RES008781,Missing mark,Marks,61.5,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00050,RES004300,Missing mark,Marks,89.0,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00051,RES012401,Missing mark,Marks,72.6,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00052,RES007347,Missing mark,Marks,65.4,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00053,RES016971,Missing mark,Marks,47.8,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00054,RES009322,Missing mark,Marks,71.3,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00055,RES000609,Missing mark,Marks,59.6,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00056,RES011125,Missing mark,Marks,77.4,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00057,RES021890,Missing mark,Marks,70.6,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00058,RES018595,Missing mark,Marks,84.2,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00059,RES020355,Missing mark,Marks,80.2,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00060,RES004425,Missing mark,Marks,46.5,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00061,RES012363,Missing mark,Marks,72.3,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00062,RES018982,Missing mark,Marks,87.7,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00063,RES020176,Missing mark,Marks,46.7,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00064,RES014492,Missing mark,Marks,60.2,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00065,RES022968,Missing mark,Marks,62.7,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00066,RES009185,Missing mark,Marks,72.4,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00067,RES014027,Missing mark,Marks,85.8,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00068,RES004897,Missing mark,Marks,65.9,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00069,RES017462,Missing mark,Marks,65.2,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00070,RES006952,Missing mark,Marks,43.0,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00071,RES004602,Missing mark,Marks,79.8,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00072,RES014553,Missing mark,Marks,75.8,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00073,RES011889,Missing mark,Marks,74.7,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00074,RES000531,Missing mark,Marks,59.1,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00075,RES020882,Missing mark,Marks,63.6,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00076,RES021634,Missing mark,Marks,75.0,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00077,RES023193,Missing mark,Marks,91.6,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00078,RES012680,Missing mark,Marks,77.1,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00079,RES018497,Missing mark,Marks,76.0,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00080,RES019162,Missing mark,Marks,42.5,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00081,RES022271,Missing mark,Marks,63.2,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00082,RES024062,Missing mark,Marks,56.2,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00083,RES021781,Missing mark,Marks,84.4,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00084,RES010930,Missing mark,Marks,66.5,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00085,RES011941,Missing mark,Marks,85.9,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00086,RES015651,Missing mark,Marks,74.1,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00087,RES011719,Missing mark,Marks,45.8,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00088,RES003079,Missing mark,Marks,60.0,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00089,RES015152,Missing mark,Marks,60.8,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00090,RES022388,Missing mark,Marks,59.2,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00091,RES013180,Missing mark,Marks,68.5,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00092,RES005368,Missing mark,Marks,55.5,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00093,RES018469,Missing mark,Marks,48.1,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00094,RES024543,Missing mark,Marks,81.5,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00095,RES011160,Missing mark,Marks,61.2,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00096,RES009232,Missing mark,Marks,47.4,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00097,RES024170,Missing mark,Marks,62.4,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00098,RES016064,Missing mark,Marks,53.3,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00099,RES009834,Missing mark,Marks,53.1,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00100,RES004186,Missing mark,Marks,61.8,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00101,RES015272,Missing mark,Marks,30.2,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00102,RES020031,Missing mark,Marks,55.9,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00103,RES003673,Missing mark,Marks,82.3,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00104,RES007382,Missing mark,Marks,86.0,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00105,RES023958,Missing mark,Marks,49.9,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00106,RES010862,Missing mark,Marks,56.7,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00107,RES003284,Missing mark,Marks,58.5,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00108,RES008434,Missing mark,Marks,80.9,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00109,RES017487,Missing mark,Marks,44.2,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00110,RES006034,Missing mark,Marks,77.3,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00111,RES010279,Missing mark,Marks,44.6,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00112,RES009151,Missing mark,Marks,69.8,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00113,RES000318,Missing mark,Marks,44.3,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00114,RES024724,Missing mark,Marks,43.4,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00115,RES018622,Missing mark,Marks,58.7,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00116,RES024817,Missing mark,Marks,51.1,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00117,RES005725,Missing mark,Marks,44.8,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00118,RES014745,Missing mark,Marks,65.9,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00119,RES001642,Missing mark,Marks,83.2,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00120,RES005740,Missing mark,Marks,96.1,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00121,RES023917,Missing mark,Marks,70.3,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00122,RES010252,Missing mark,Marks,64.9,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00123,RES001715,Missing mark,Marks,73.7,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00124,RES003519,Missing mark,Marks,72.9,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00125,RES016115,Missing mark,Marks,65.9,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00126,RES021520,Missing mark,Marks,60.3,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00127,RES000065,Missing mark,Marks,42.9,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00128,RES004558,Missing mark,Marks,58.1,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00129,RES004802,Missing mark,Marks,63.3,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00130,RES012252,Missing mark,Marks,53.5,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00131,RES008779,Missing mark,Marks,78.1,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00132,RES013216,Missing mark,Marks,89.9,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00133,RES011668,Missing mark,Marks,45.1,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00134,RES009130,Missing mark,Marks,69.5,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00135,RES024362,Missing mark,Marks,41.3,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00136,RES003593,Missing mark,Marks,54.3,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00137,RES005142,Missing mark,Marks,81.5,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00138,RES000552,Missing mark,Marks,65.0,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00139,RES011943,Missing mark,Marks,61.1,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00140,RES020535,Missing mark,Marks,54.3,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00141,RES018939,Missing mark,Marks,69.6,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00142,RES013802,Missing mark,Marks,87.1,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00143,RES018225,Missing mark,Marks,60.8,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00144,RES021981,Missing mark,Marks,90.6,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00145,RES011705,Missing mark,Marks,48.9,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00146,RES005609,Missing mark,Marks,68.0,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00147,RES003638,Missing mark,Marks,48.8,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00148,RES022800,Missing mark,Marks,37.3,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00149,RES024346,Missing mark,Marks,84.1,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00150,RES015364,Missing mark,Marks,43.7,Confirm the mark from the authoritative source; do not automatically impute.,Pending / blank mark
+ISS00151,RES021406,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,81.7
+ISS00152,RES003854,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,74.3
+ISS00153,RES023949,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,89.3
+ISS00154,RES018800,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,40.3
+ISS00155,RES003931,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,70.3
+ISS00156,RES010306,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,60.7
+ISS00157,RES008975,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,100.0
+ISS00158,RES024259,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,73.4
+ISS00159,RES016470,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,66.1
+ISS00160,RES010124,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,76.2
+ISS00161,RES018542,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,69.8
+ISS00162,RES009619,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,100.0
+ISS00163,RES016787,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,63.0
+ISS00164,RES012255,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,70.5
+ISS00165,RES013720,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,84.1
+ISS00166,RES011045,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,77.8
+ISS00167,RES022171,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,54.1
+ISS00168,RES015457,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,70.9
+ISS00169,RES002668,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,72.0
+ISS00170,RES018480,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,87.3
+ISS00171,RES013587,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,61.6
+ISS00172,RES002162,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,83.6
+ISS00173,RES007771,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,71.6
+ISS00174,RES023645,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,48.2
+ISS00175,RES001953,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,51.2
+ISS00176,RES003660,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,56.6
+ISS00177,RES015685,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,48.7
+ISS00178,RES024144,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,57.8
+ISS00179,RES013611,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,69.0
+ISS00180,RES022740,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,61.1
+ISS00181,RES020515,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,53.5
+ISS00182,RES017080,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,54.7
+ISS00183,RES017900,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,56.9
+ISS00184,RES016950,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,60.3
+ISS00185,RES005607,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,47.7
+ISS00186,RES015359,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,46.1
+ISS00187,RES000913,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,77.4
+ISS00188,RES018457,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,44.2
+ISS00189,RES004484,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,72.8
+ISS00190,RES012249,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,86.2
+ISS00191,RES012102,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,95.0
+ISS00192,RES023887,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,57.5
+ISS00193,RES006987,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,56.0
+ISS00194,RES003369,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,57.7
+ISS00195,RES015793,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,65.0
+ISS00196,RES001365,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,57.6
+ISS00197,RES013348,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,75.6
+ISS00198,RES011168,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,100.0
+ISS00199,RES024536,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,67.3
+ISS00200,RES023762,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,45.9
+ISS00201,RES013854,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,63.6
+ISS00202,RES010225,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,57.6
+ISS00203,RES001136,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,62.4
+ISS00204,RES012805,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,67.4
+ISS00205,RES023548,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,79.2
+ISS00206,RES015986,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,62.5
+ISS00207,RES020929,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,52.9
+ISS00208,RES004536,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,57.3
+ISS00209,RES011464,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,52.8
+ISS00210,RES000675,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,46.0
+ISS00211,RES011826,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,36.2
+ISS00212,RES007465,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,66.9
+ISS00213,RES004067,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,79.7
+ISS00214,RES009038,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,84.6
+ISS00215,RES019077,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,54.6
+ISS00216,RES019171,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,51.8
+ISS00217,RES000302,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,56.4
+ISS00218,RES000845,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,38.3
+ISS00219,RES015938,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,84.6
+ISS00220,RES000927,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,50.8
+ISS00221,RES001554,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,49.3
+ISS00222,RES006856,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,70.1
+ISS00223,RES006383,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,76.4
+ISS00224,RES021358,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,63.9
+ISS00225,RES012653,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,73.3
+ISS00226,RES004927,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,80.1
+ISS00227,RES005063,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,75.5
+ISS00228,RES001840,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,81.7
+ISS00229,RES005826,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,80.4
+ISS00230,RES013816,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,55.3
+ISS00231,RES005105,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,74.9
+ISS00232,RES003864,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,71.7
+ISS00233,RES020419,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,84.6
+ISS00234,RES002910,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,96.9
+ISS00235,RES005055,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,66.0
+ISS00236,RES016338,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,62.6
+ISS00237,RES013492,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,70.6
+ISS00238,RES017905,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,83.1
+ISS00239,RES005193,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,42.9
+ISS00240,RES002247,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,73.8
+ISS00241,RES016423,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,49.0
+ISS00242,RES004181,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,37.8
+ISS00243,RES016492,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,59.4
+ISS00244,RES003069,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,43.1
+ISS00245,RES024253,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,65.0
+ISS00246,RES010039,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,84.3
+ISS00247,RES024260,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,67.8
+ISS00248,RES002963,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,63.0
+ISS00249,RES015409,Mark outside valid range,Marks,105.0,Verify against the source record; valid mark range is 0–100.,54.6
+ISS00250,RES019937,Mark outside valid range,Marks,-5.0,Verify against the source record; valid mark range is 0–100.,60.4
+ISS00251,RES023197,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,C
+ISS00252,RES015645,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00253,RES005341,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00254,RES007742,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,C
+ISS00255,RES004946,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00256,RES019959,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,C
+ISS00257,RES017123,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00258,RES018314,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00259,RES005517,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00260,RES011848,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00261,RES019304,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00262,RES006443,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00263,RES012231,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00264,RES006069,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00265,RES019580,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,C
+ISS00266,RES000120,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00267,RES012289,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00268,RES013805,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00269,RES004629,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,C
+ISS00270,RES009169,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,C
+ISS00271,RES011260,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00272,RES011027,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00273,RES017698,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00274,RES001030,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00275,RES014540,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00276,RES002726,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,C
+ISS00277,RES013470,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00278,RES004241,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,C
+ISS00279,RES001369,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,D
+ISS00280,RES002832,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00281,RES006908,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,F
+ISS00282,RES021384,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,F
+ISS00283,RES024562,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00284,RES015563,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,C
+ISS00285,RES010128,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,D
+ISS00286,RES011734,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00287,RES024804,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,D
+ISS00288,RES009150,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00289,RES008102,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,D
+ISS00290,RES007137,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00291,RES011152,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,F
+ISS00292,RES004686,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00293,RES007215,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,D
+ISS00294,RES021787,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,F
+ISS00295,RES007383,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,D
+ISS00296,RES003215,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00297,RES011037,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00298,RES006729,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,C
+ISS00299,RES001006,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,C
+ISS00300,RES002714,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00301,RES020148,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00302,RES020320,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00303,RES012023,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00304,RES004370,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00305,RES022401,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,C
+ISS00306,RES012616,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00307,RES008792,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00308,RES003394,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00309,RES003585,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00310,RES015399,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00311,RES021491,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,D
+ISS00312,RES003396,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00313,RES018629,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,D
+ISS00314,RES024325,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,D
+ISS00315,RES016912,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00316,RES004850,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00317,RES007651,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,D
+ISS00318,RES002056,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00319,RES024263,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00320,RES000202,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00321,RES013421,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,D
+ISS00322,RES002985,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00323,RES008321,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,D
+ISS00324,RES004168,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00325,RES009233,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,C
+ISS00326,RES022067,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,C
+ISS00327,RES014932,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00328,RES001648,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00329,RES000997,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00330,RES000850,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00331,RES022294,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00332,RES018808,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00333,RES002869,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00334,RES002643,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00335,RES001949,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00336,RES012709,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,C
+ISS00337,RES010060,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00338,RES021142,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00339,RES006282,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00340,RES006574,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00341,RES000504,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,C
+ISS00342,RES009484,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00343,RES000585,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00344,RES006200,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00345,RES019152,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00346,RES005726,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,D
+ISS00347,RES018280,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,C
+ISS00348,RES014780,Grade inconsistent with mark,Grade,F,Recalculate the grade from the mark using the documented grading bands.,A
+ISS00349,RES000060,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,B
+ISS00350,RES018212,Grade inconsistent with mark,Grade,A,Recalculate the grade from the mark using the documented grading bands.,D
+ISS00351,RES006979,Duplicate result record,Result_ID,RES006979,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00352,RES018145,Duplicate result record,Result_ID,RES018145,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00353,RES016587,Duplicate result record,Result_ID,RES016587,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00354,RES015312,Duplicate result record,Result_ID,RES015312,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00355,RES017209,Duplicate result record,Result_ID,RES017209,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00356,RES001237,Duplicate result record,Result_ID,RES001237,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00357,RES015566,Duplicate result record,Result_ID,RES015566,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00358,RES012365,Duplicate result record,Result_ID,RES012365,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00359,RES018203,Duplicate result record,Result_ID,RES018203,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00360,RES011467,Duplicate result record,Result_ID,RES011467,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00361,RES009828,Duplicate result record,Result_ID,RES009828,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00362,RES002223,Duplicate result record,Result_ID,RES002223,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00363,RES000709,Duplicate result record,Result_ID,RES000709,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00364,RES008864,Duplicate result record,Result_ID,RES008864,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00365,RES004948,Duplicate result record,Result_ID,RES004948,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00366,RES017408,Duplicate result record,Result_ID,RES017408,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00367,RES010091,Duplicate result record,Result_ID,RES010091,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00368,RES012271,Duplicate result record,Result_ID,RES012271,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00369,RES014351,Duplicate result record,Result_ID,RES014351,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00370,RES005104,Duplicate result record,Result_ID,RES005104,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00371,RES020662,Duplicate result record,Result_ID,RES020662,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00372,RES020086,Duplicate result record,Result_ID,RES020086,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00373,RES017771,Duplicate result record,Result_ID,RES017771,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00374,RES008433,Duplicate result record,Result_ID,RES008433,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00375,RES021853,Duplicate result record,Result_ID,RES021853,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00376,RES020288,Duplicate result record,Result_ID,RES020288,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00377,RES019344,Duplicate result record,Result_ID,RES019344,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00378,RES007549,Duplicate result record,Result_ID,RES007549,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00379,RES020182,Duplicate result record,Result_ID,RES020182,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00380,RES001472,Duplicate result record,Result_ID,RES001472,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00381,RES010752,Duplicate result record,Result_ID,RES010752,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00382,RES012501,Duplicate result record,Result_ID,RES012501,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00383,RES015843,Duplicate result record,Result_ID,RES015843,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00384,RES008302,Duplicate result record,Result_ID,RES008302,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00385,RES005395,Duplicate result record,Result_ID,RES005395,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00386,RES014573,Duplicate result record,Result_ID,RES014573,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00387,RES019045,Duplicate result record,Result_ID,RES019045,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00388,RES019738,Duplicate result record,Result_ID,RES019738,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00389,RES010683,Duplicate result record,Result_ID,RES010683,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00390,RES005808,Duplicate result record,Result_ID,RES005808,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00391,RES003342,Duplicate result record,Result_ID,RES003342,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00392,RES021721,Duplicate result record,Result_ID,RES021721,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00393,RES008902,Duplicate result record,Result_ID,RES008902,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00394,RES021321,Duplicate result record,Result_ID,RES021321,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00395,RES007729,Duplicate result record,Result_ID,RES007729,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00396,RES002271,Duplicate result record,Result_ID,RES002271,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00397,RES006279,Duplicate result record,Result_ID,RES006279,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00398,RES010305,Duplicate result record,Result_ID,RES010305,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00399,RES004150,Duplicate result record,Result_ID,RES004150,Retain one authoritative record for each Result_ID.,Duplicate row removed
+ISS00400,RES004724,Duplicate result record,Result_ID,RES004724,Retain one authoritative record for each Result_ID.,Duplicate row removed

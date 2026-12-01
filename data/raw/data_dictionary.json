@@ -1,0 +1,44 @@
+{
+  "students.csv": {
+    "Student_ID": "Unique student identifier",
+    "Department": "Academic department",
+    "Programme": "Degree programme",
+    "Study_Year": "Current study year (1-3)",
+    "Enrollment_Year": "Year of university entry",
+    "Student_Status": "Active or Deferred",
+    "Cohort_ID": "Programme and study-year grouping"
+  },
+  "courses.csv": {
+    "Course_ID": "Unique course identifier",
+    "Course_Name": "Synthetic course title",
+    "Department": "Owning department",
+    "Programme": "Owning programme",
+    "Study_Year": "Course year level",
+    "Credits": "Course credit value",
+    "Semester": "Teaching semester"
+  },
+  "examination_results": {
+    "Result_ID": "Unique result identifier",
+    "Student_ID": "Student foreign key",
+    "Course_ID": "Course foreign key",
+    "Academic_Term": "Academic term",
+    "Exam_Date": "Scheduled examination date",
+    "Assessment_Component": "Assessment type",
+    "Marks": "Mark from 0 to 100; may be missing",
+    "Grade": "A/B/C/D/F/AB/Pending",
+    "Result_Status": "Pass/Fail/Absent/Pending"
+  },
+  "exam_schedule": {
+    "Exam_ID": "Unique exam-session identifier",
+    "Course_ID": "Course foreign key",
+    "Programme": "Programme cohort",
+    "Study_Year": "Study year",
+    "Cohort_ID": "Cohort identifier",
+    "Exam_Date": "Exam date",
+    "Start_Time": "Start time",
+    "End_Time": "End time",
+    "Venue_ID": "Venue foreign key",
+    "Expected_Candidates": "Expected candidate count",
+    "Academic_Term": "Academic term"
+  }
+}

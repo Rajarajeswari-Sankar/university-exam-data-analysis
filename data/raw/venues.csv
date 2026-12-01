@@ -1,0 +1,13 @@
+Venue_ID,Venue_Name,Capacity,Campus
+VEN001,Main Hall,300,North Campus
+VEN002,Lecture Theatre A,280,North Campus
+VEN003,Lecture Theatre B,260,North Campus
+VEN004,Science Hall,240,East Campus
+VEN005,Engineering Hall,230,East Campus
+VEN006,Business Auditorium,220,Central Campus
+VEN007,Room C101,210,Central Campus
+VEN008,Room C102,200,Central Campus
+VEN009,Room D201,190,South Campus
+VEN010,Room D202,180,South Campus
+VEN011,Room E301,170,South Campus
+VEN012,Room E302,160,South Campus

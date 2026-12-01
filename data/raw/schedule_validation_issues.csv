@@ -1,0 +1,3 @@
+Issue_ID,Exam_ID,Issue_Type,Description,Recommended_Action,Cleaned_Value
+SCH001,EXM0006,Venue double-booking,Two examinations are assigned to the same venue at the same date and time.,Move one examination to another available venue with sufficient capacity.,VEN002
+SCH002,EXM0003,Venue capacity exceeded,177 expected candidates versus VEN012 capacity 160.,Allocate a venue with capacity at least equal to expected candidates.,VEN001
