@@ -11,4 +11,5 @@ Thumbs.db
 .vscode/
 
 # Excel temp files
-~$*
+~$*anaconda_projects/
+.ipynb_checkpoints/

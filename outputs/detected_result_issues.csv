@@ -1,0 +1,401 @@
+Result_ID,Issue_Type,Marks,Grade,Result_Status
+RES006979,Duplicate record,81.2,A,Pass
+RES018145,Duplicate record,61.6,B,Pass
+RES016587,Duplicate record,59.8,C,Pass
+RES015312,Duplicate record,78.7,A,Pass
+RES017209,Duplicate record,54.8,C,Pass
+RES001237,Duplicate record,51.2,C,Pass
+RES015566,Duplicate record,62.9,B,Pass
+RES012365,Duplicate record,62.6,B,Pass
+RES018203,Duplicate record,78.7,A,Pass
+RES011467,Duplicate record,42.9,D,Pass
+RES009828,Duplicate record,83.4,A,Pass
+RES002223,Duplicate record,60.9,B,Pass
+RES000709,Duplicate record,51.9,C,Pass
+RES008864,Duplicate record,67.5,B,Pass
+RES004948,Duplicate record,60.4,B,Pass
+RES017408,Duplicate record,70.0,A,Pass
+RES010091,Duplicate record,63.6,B,Pass
+RES012271,Duplicate record,100.0,A,Pass
+RES014351,Duplicate record,58.7,C,Pass
+RES005104,Duplicate record,78.6,A,Pass
+RES020662,Duplicate record,63.8,B,Pass
+RES020086,Duplicate record,56.1,C,Pass
+RES017771,Duplicate record,76.0,A,Pass
+RES008433,Duplicate record,56.1,C,Pass
+RES021853,Duplicate record,65.2,B,Pass
+RES020288,Duplicate record,61.2,B,Pass
+RES019344,Duplicate record,52.0,C,Pass
+RES007549,Duplicate record,57.4,C,Pass
+RES020182,Duplicate record,51.6,C,Pass
+RES001472,Duplicate record,78.7,A,Pass
+RES010752,Duplicate record,56.8,C,Pass
+RES012501,Duplicate record,46.1,D,Pass
+RES015843,Duplicate record,43.6,D,Pass
+RES008302,Duplicate record,93.1,A,Pass
+RES005395,Duplicate record,66.2,B,Pass
+RES014573,Duplicate record,30.5,F,Fail
+RES019045,Duplicate record,68.2,B,Pass
+RES019738,Duplicate record,79.4,A,Pass
+RES010683,Duplicate record,67.0,B,Pass
+RES005808,Duplicate record,45.0,D,Pass
+RES003342,Duplicate record,45.3,D,Pass
+RES021721,Duplicate record,91.7,A,Pass
+RES008902,Duplicate record,38.4,F,Fail
+RES021321,Duplicate record,50.0,C,Pass
+RES007729,Duplicate record,85.4,A,Pass
+RES002271,Duplicate record,81.9,A,Pass
+RES006279,Duplicate record,54.0,C,Pass
+RES010305,Duplicate record,53.9,C,Pass
+RES004150,Duplicate record,40.4,D,Pass
+RES004724,Duplicate record,70.7,A,Pass
+RES000065,Missing mark,,,Pending
+RES000111,Missing mark,,,Pending
+RES000318,Missing mark,,,Pending
+RES000495,Missing mark,,,Pending
+RES000523,Missing mark,,,Pending
+RES000531,Missing mark,,,Pending
+RES000552,Missing mark,,,Pending
+RES000609,Missing mark,,,Pending
+RES001547,Missing mark,,,Pending
+RES001642,Missing mark,,,Pending
+RES001715,Missing mark,,,Pending
+RES002040,Missing mark,,,Pending
+RES002121,Missing mark,,,Pending
+RES002301,Missing mark,,,Pending
+RES003033,Missing mark,,,Pending
+RES003079,Missing mark,,,Pending
+RES003156,Missing mark,,,Pending
+RES003284,Missing mark,,,Pending
+RES003519,Missing mark,,,Pending
+RES003593,Missing mark,,,Pending
+RES003638,Missing mark,,,Pending
+RES003673,Missing mark,,,Pending
+RES004186,Missing mark,,,Pending
+RES004300,Missing mark,,,Pending
+RES004425,Missing mark,,,Pending
+RES004558,Missing mark,,,Pending
+RES004602,Missing mark,,,Pending
+RES004802,Missing mark,,,Pending
+RES004897,Missing mark,,,Pending
+RES005142,Missing mark,,,Pending
+RES005368,Missing mark,,,Pending
+RES005609,Missing mark,,,Pending
+RES005716,Missing mark,,,Pending
+RES005725,Missing mark,,,Pending
+RES005740,Missing mark,,,Pending
+RES005997,Missing mark,,,Pending
+RES006034,Missing mark,,,Pending
+RES006445,Missing mark,,,Pending
+RES006709,Missing mark,,,Pending
+RES006952,Missing mark,,,Pending
+RES007347,Missing mark,,,Pending
+RES007382,Missing mark,,,Pending
+RES007409,Missing mark,,,Pending
+RES007514,Missing mark,,,Pending
+RES007744,Missing mark,,,Pending
+RES008043,Missing mark,,,Pending
+RES008434,Missing mark,,,Pending
+RES008779,Missing mark,,,Pending
+RES008781,Missing mark,,,Pending
+RES009130,Missing mark,,,Pending
+RES009151,Missing mark,,,Pending
+RES009185,Missing mark,,,Pending
+RES009232,Missing mark,,,Pending
+RES009322,Missing mark,,,Pending
+RES009834,Missing mark,,,Pending
+RES009858,Missing mark,,,Pending
+RES010252,Missing mark,,,Pending
+RES010279,Missing mark,,,Pending
+RES010314,Missing mark,,,Pending
+RES010799,Missing mark,,,Pending
+RES010862,Missing mark,,,Pending
+RES010930,Missing mark,,,Pending
+RES010993,Missing mark,,,Pending
+RES011125,Missing mark,,,Pending
+RES011160,Missing mark,,,Pending
+RES011461,Missing mark,,,Pending
+RES011668,Missing mark,,,Pending
+RES011705,Missing mark,,,Pending
+RES011719,Missing mark,,,Pending
+RES011720,Missing mark,,,Pending
+RES011889,Missing mark,,,Pending
+RES011941,Missing mark,,,Pending
+RES011943,Missing mark,,,Pending
+RES012138,Missing mark,,,Pending
+RES012252,Missing mark,,,Pending
+RES012307,Missing mark,,,Pending
+RES012363,Missing mark,,,Pending
+RES012384,Missing mark,,,Pending
+RES012401,Missing mark,,,Pending
+RES012404,Missing mark,,,Pending
+RES012412,Missing mark,,,Pending
+RES012680,Missing mark,,,Pending
+RES012918,Missing mark,,,Pending
+RES013061,Missing mark,,,Pending
+RES013076,Missing mark,,,Pending
+RES013180,Missing mark,,,Pending
+RES013216,Missing mark,,,Pending
+RES013365,Missing mark,,,Pending
+RES013802,Missing mark,,,Pending
+RES014027,Missing mark,,,Pending
+RES014492,Missing mark,,,Pending
+RES014553,Missing mark,,,Pending
+RES014733,Missing mark,,,Pending
+RES014745,Missing mark,,,Pending
+RES014831,Missing mark,,,Pending
+RES015152,Missing mark,,,Pending
+RES015272,Missing mark,,,Pending
+RES015364,Missing mark,,,Pending
+RES015550,Missing mark,,,Pending
+RES015651,Missing mark,,,Pending
+RES015853,Missing mark,,,Pending
+RES016064,Missing mark,,,Pending
+RES016115,Missing mark,,,Pending
+RES016971,Missing mark,,,Pending
+RES016991,Missing mark,,,Pending
+RES017419,Missing mark,,,Pending
+RES017462,Missing mark,,,Pending
+RES017487,Missing mark,,,Pending
+RES018225,Missing mark,,,Pending
+RES018469,Missing mark,,,Pending
+RES018497,Missing mark,,,Pending
+RES018595,Missing mark,,,Pending
+RES018622,Missing mark,,,Pending
+RES018834,Missing mark,,,Pending
+RES018871,Missing mark,,,Pending
+RES018939,Missing mark,,,Pending
+RES018982,Missing mark,,,Pending
+RES019162,Missing mark,,,Pending
+RES020031,Missing mark,,,Pending
+RES020176,Missing mark,,,Pending
+RES020355,Missing mark,,,Pending
+RES020535,Missing mark,,,Pending
+RES020776,Missing mark,,,Pending
+RES020882,Missing mark,,,Pending
+RES021225,Missing mark,,,Pending
+RES021300,Missing mark,,,Pending
+RES021520,Missing mark,,,Pending
+RES021634,Missing mark,,,Pending
+RES021781,Missing mark,,,Pending
+RES021890,Missing mark,,,Pending
+RES021981,Missing mark,,,Pending
+RES022271,Missing mark,,,Pending
+RES022388,Missing mark,,,Pending
+RES022800,Missing mark,,,Pending
+RES022960,Missing mark,,,Pending
+RES022968,Missing mark,,,Pending
+RES023193,Missing mark,,,Pending
+RES023801,Missing mark,,,Pending
+RES023917,Missing mark,,,Pending
+RES023958,Missing mark,,,Pending
+RES024062,Missing mark,,,Pending
+RES024170,Missing mark,,,Pending
+RES024198,Missing mark,,,Pending
+RES024210,Missing mark,,,Pending
+RES024346,Missing mark,,,Pending
+RES024362,Missing mark,,,Pending
+RES024543,Missing mark,,,Pending
+RES024686,Missing mark,,,Pending
+RES024724,Missing mark,,,Pending
+RES024817,Missing mark,,,Pending
+RES000302,Mark out of range,105.0,A,Fail
+RES000675,Mark out of range,-5.0,F,Fail
+RES000845,Mark out of range,-5.0,F,Fail
+RES000913,Mark out of range,105.0,A,Fail
+RES000927,Mark out of range,-5.0,F,Fail
+RES001136,Mark out of range,105.0,A,Fail
+RES001365,Mark out of range,-5.0,F,Fail
+RES001554,Mark out of range,105.0,A,Fail
+RES001840,Mark out of range,-5.0,F,Fail
+RES001953,Mark out of range,105.0,A,Fail
+RES002162,Mark out of range,-5.0,F,Fail
+RES002247,Mark out of range,-5.0,F,Fail
+RES002668,Mark out of range,105.0,A,Fail
+RES002910,Mark out of range,-5.0,F,Fail
+RES002963,Mark out of range,-5.0,F,Fail
+RES003069,Mark out of range,-5.0,F,Fail
+RES003369,Mark out of range,-5.0,F,Fail
+RES003660,Mark out of range,-5.0,F,Fail
+RES003854,Mark out of range,-5.0,F,Fail
+RES003864,Mark out of range,-5.0,F,Fail
+RES003931,Mark out of range,105.0,A,Fail
+RES004067,Mark out of range,105.0,A,Fail
+RES004181,Mark out of range,-5.0,F,Fail
+RES004484,Mark out of range,105.0,A,Fail
+RES004536,Mark out of range,-5.0,F,Fail
+RES004927,Mark out of range,-5.0,F,Fail
+RES005055,Mark out of range,105.0,A,Fail
+RES005063,Mark out of range,105.0,A,Fail
+RES005105,Mark out of range,105.0,A,Fail
+RES005193,Mark out of range,105.0,A,Fail
+RES005607,Mark out of range,105.0,A,Fail
+RES005826,Mark out of range,105.0,A,Fail
+RES006383,Mark out of range,105.0,A,Fail
+RES006856,Mark out of range,-5.0,F,Fail
+RES006987,Mark out of range,105.0,A,Fail
+RES007465,Mark out of range,-5.0,F,Fail
+RES007771,Mark out of range,105.0,A,Fail
+RES008975,Mark out of range,105.0,A,Fail
+RES009038,Mark out of range,-5.0,F,Fail
+RES009619,Mark out of range,-5.0,F,Fail
+RES010039,Mark out of range,-5.0,F,Fail
+RES010124,Mark out of range,-5.0,F,Fail
+RES010225,Mark out of range,-5.0,F,Fail
+RES010306,Mark out of range,-5.0,F,Fail
+RES011045,Mark out of range,-5.0,F,Fail
+RES011168,Mark out of range,-5.0,F,Fail
+RES011464,Mark out of range,105.0,A,Fail
+RES011826,Mark out of range,105.0,A,Fail
+RES012102,Mark out of range,105.0,A,Fail
+RES012249,Mark out of range,-5.0,F,Fail
+RES012255,Mark out of range,-5.0,F,Fail
+RES012653,Mark out of range,105.0,A,Fail
+RES012805,Mark out of range,-5.0,F,Fail
+RES013348,Mark out of range,105.0,A,Fail
+RES013492,Mark out of range,105.0,A,Fail
+RES013587,Mark out of range,105.0,A,Fail
+RES013611,Mark out of range,105.0,A,Fail
+RES013720,Mark out of range,105.0,A,Fail
+RES013816,Mark out of range,-5.0,F,Fail
+RES013854,Mark out of range,105.0,A,Fail
+RES015359,Mark out of range,-5.0,F,Fail
+RES015409,Mark out of range,105.0,A,Fail
+RES015457,Mark out of range,-5.0,F,Fail
+RES015685,Mark out of range,105.0,A,Fail
+RES015793,Mark out of range,105.0,A,Fail
+RES015938,Mark out of range,105.0,A,Fail
+RES015986,Mark out of range,-5.0,F,Fail
+RES016338,Mark out of range,-5.0,F,Fail
+RES016423,Mark out of range,105.0,A,Fail
+RES016470,Mark out of range,105.0,A,Fail
+RES016492,Mark out of range,105.0,A,Fail
+RES016787,Mark out of range,105.0,A,Fail
+RES016950,Mark out of range,-5.0,F,Fail
+RES017080,Mark out of range,-5.0,F,Fail
+RES017900,Mark out of range,105.0,A,Fail
+RES017905,Mark out of range,-5.0,F,Fail
+RES018457,Mark out of range,-5.0,F,Fail
+RES018480,Mark out of range,-5.0,F,Fail
+RES018542,Mark out of range,105.0,A,Fail
+RES018800,Mark out of range,-5.0,F,Fail
+RES019077,Mark out of range,105.0,A,Fail
+RES019171,Mark out of range,-5.0,F,Fail
+RES019937,Mark out of range,-5.0,F,Fail
+RES020419,Mark out of range,105.0,A,Fail
+RES020515,Mark out of range,105.0,A,Fail
+RES020929,Mark out of range,105.0,A,Fail
+RES021358,Mark out of range,-5.0,F,Fail
+RES021406,Mark out of range,105.0,A,Fail
+RES022171,Mark out of range,105.0,A,Fail
+RES022740,Mark out of range,-5.0,F,Fail
+RES023548,Mark out of range,105.0,A,Fail
+RES023645,Mark out of range,-5.0,F,Fail
+RES023762,Mark out of range,-5.0,F,Fail
+RES023887,Mark out of range,-5.0,F,Fail
+RES023949,Mark out of range,105.0,A,Fail
+RES024144,Mark out of range,-5.0,F,Fail
+RES024253,Mark out of range,105.0,A,Fail
+RES024259,Mark out of range,-5.0,F,Fail
+RES024260,Mark out of range,105.0,A,Fail
+RES024536,Mark out of range,105.0,A,Fail
+RES000060,Grade inconsistency,61.5,A,Pass
+RES000120,Grade inconsistency,74.1,F,Pass
+RES000202,Grade inconsistency,65.5,A,Pass
+RES000504,Grade inconsistency,52.0,A,Pass
+RES000585,Grade inconsistency,76.2,F,Pass
+RES000850,Grade inconsistency,75.4,F,Pass
+RES000997,Grade inconsistency,68.1,A,Pass
+RES001006,Grade inconsistency,56.3,A,Pass
+RES001030,Grade inconsistency,73.3,F,Pass
+RES001369,Grade inconsistency,47.5,A,Pass
+RES001648,Grade inconsistency,84.6,F,Pass
+RES001949,Grade inconsistency,71.2,F,Pass
+RES002056,Grade inconsistency,80.5,F,Pass
+RES002643,Grade inconsistency,68.6,A,Pass
+RES002714,Grade inconsistency,89.3,F,Pass
+RES002726,Grade inconsistency,58.8,A,Pass
+RES002832,Grade inconsistency,91.0,F,Pass
+RES002869,Grade inconsistency,74.6,F,Pass
+RES002985,Grade inconsistency,60.5,A,Pass
+RES003215,Grade inconsistency,69.1,A,Pass
+RES003394,Grade inconsistency,60.8,A,Pass
+RES003396,Grade inconsistency,60.7,A,Pass
+RES003585,Grade inconsistency,62.8,A,Pass
+RES004168,Grade inconsistency,62.3,A,Pass
+RES004241,Grade inconsistency,53.4,A,Pass
+RES004370,Grade inconsistency,68.2,A,Pass
+RES004629,Grade inconsistency,58.6,A,Pass
+RES004686,Grade inconsistency,72.2,F,Pass
+RES004850,Grade inconsistency,61.1,A,Pass
+RES004946,Grade inconsistency,62.3,A,Pass
+RES005341,Grade inconsistency,62.2,A,Pass
+RES005517,Grade inconsistency,65.2,A,Pass
+RES005726,Grade inconsistency,47.5,A,Pass
+RES006069,Grade inconsistency,61.4,A,Pass
+RES006200,Grade inconsistency,65.0,A,Pass
+RES006282,Grade inconsistency,62.6,A,Pass
+RES006443,Grade inconsistency,77.1,F,Pass
+RES006574,Grade inconsistency,68.1,A,Pass
+RES006729,Grade inconsistency,50.7,A,Pass
+RES006908,Grade inconsistency,24.5,A,Fail
+RES007137,Grade inconsistency,80.5,F,Pass
+RES007215,Grade inconsistency,48.7,A,Pass
+RES007383,Grade inconsistency,48.4,A,Pass
+RES007651,Grade inconsistency,46.4,A,Pass
+RES007742,Grade inconsistency,56.8,A,Pass
+RES008102,Grade inconsistency,41.3,A,Pass
+RES008321,Grade inconsistency,44.5,A,Pass
+RES008792,Grade inconsistency,69.5,A,Pass
+RES009150,Grade inconsistency,78.1,F,Pass
+RES009169,Grade inconsistency,58.8,A,Pass
+RES009233,Grade inconsistency,51.5,A,Pass
+RES009484,Grade inconsistency,68.4,A,Pass
+RES010060,Grade inconsistency,95.4,F,Pass
+RES010128,Grade inconsistency,45.4,A,Pass
+RES011027,Grade inconsistency,76.4,F,Pass
+RES011037,Grade inconsistency,75.2,F,Pass
+RES011152,Grade inconsistency,36.2,A,Fail
+RES011260,Grade inconsistency,60.8,A,Pass
+RES011734,Grade inconsistency,72.6,F,Pass
+RES011848,Grade inconsistency,68.7,A,Pass
+RES012023,Grade inconsistency,71.9,F,Pass
+RES012231,Grade inconsistency,76.2,F,Pass
+RES012289,Grade inconsistency,62.4,A,Pass
+RES012616,Grade inconsistency,91.3,F,Pass
+RES012709,Grade inconsistency,52.2,A,Pass
+RES013421,Grade inconsistency,41.4,A,Pass
+RES013470,Grade inconsistency,64.5,A,Pass
+RES013805,Grade inconsistency,89.0,F,Pass
+RES014540,Grade inconsistency,89.1,F,Pass
+RES014780,Grade inconsistency,79.5,F,Pass
+RES014932,Grade inconsistency,91.0,F,Pass
+RES015399,Grade inconsistency,67.0,A,Pass
+RES015563,Grade inconsistency,53.3,A,Pass
+RES015645,Grade inconsistency,78.2,F,Pass
+RES016912,Grade inconsistency,71.5,F,Pass
+RES017123,Grade inconsistency,74.9,F,Pass
+RES017698,Grade inconsistency,67.6,A,Pass
+RES018212,Grade inconsistency,48.7,A,Pass
+RES018280,Grade inconsistency,57.6,A,Pass
+RES018314,Grade inconsistency,85.9,F,Pass
+RES018629,Grade inconsistency,47.5,A,Pass
+RES018808,Grade inconsistency,92.0,F,Pass
+RES019152,Grade inconsistency,66.0,A,Pass
+RES019304,Grade inconsistency,86.4,F,Pass
+RES019580,Grade inconsistency,57.7,A,Pass
+RES019959,Grade inconsistency,55.0,A,Pass
+RES020148,Grade inconsistency,78.6,F,Pass
+RES020320,Grade inconsistency,64.1,A,Pass
+RES021142,Grade inconsistency,89.1,F,Pass
+RES021384,Grade inconsistency,32.6,A,Fail
+RES021491,Grade inconsistency,48.6,A,Pass
+RES021787,Grade inconsistency,31.8,A,Fail
+RES022067,Grade inconsistency,54.9,A,Pass
+RES022294,Grade inconsistency,63.8,A,Pass
+RES022401,Grade inconsistency,50.4,A,Pass
+RES023197,Grade inconsistency,54.3,A,Pass
+RES024263,Grade inconsistency,76.5,F,Pass
+RES024325,Grade inconsistency,45.0,A,Pass
+RES024562,Grade inconsistency,76.7,F,Pass
+RES024804,Grade inconsistency,43.3,A,Pass
