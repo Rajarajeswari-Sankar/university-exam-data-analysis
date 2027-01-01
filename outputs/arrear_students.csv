@@ -1,0 +1,1683 @@
+Student_ID,Department,Programme,Arrear_Count
+STU02528,Arts,BA Psychology,4
+STU04596,Computing,BSc Computer Science,3
+STU00642,Arts,BA Psychology,3
+STU04874,Engineering,BEng Electrical Engineering,3
+STU03237,Business,BSc Accounting and Finance,3
+STU02439,Arts,BA Economics,3
+STU04278,Science,BSc Environmental Science,3
+STU02842,Science,BSc Environmental Science,3
+STU00671,Arts,BA Psychology,3
+STU04728,Arts,BA Economics,3
+STU03332,Arts,BA Economics,3
+STU01363,Business,BSc Accounting and Finance,3
+STU03267,Science,BSc Environmental Science,3
+STU01855,Computing,BSc Data Analytics,3
+STU04789,Business,BSc Accounting and Finance,3
+STU00862,Arts,BA Psychology,2
+STU03305,Computing,BSc Data Analytics,2
+STU03308,Computing,BSc Data Analytics,2
+STU00886,Science,BSc Environmental Science,2
+STU02183,Science,BSc Biological Science,2
+STU00908,Computing,BSc Data Analytics,2
+STU02184,Science,BSc Biological Science,2
+STU02185,Science,BSc Biological Science,2
+STU00911,Science,BSc Environmental Science,2
+STU04301,Business,BBA Business Management,2
+STU00934,Science,BSc Biological Science,2
+STU02154,Engineering,BEng Electrical Engineering,2
+STU04246,Business,BBA Business Management,2
+STU03364,Arts,BA Economics,2
+STU03363,Computing,BSc Computer Science,2
+STU03361,Arts,BA Psychology,2
+STU04235,Business,BBA Business Management,2
+STU04238,Computing,BSc Data Analytics,2
+STU04242,Business,BBA Business Management,2
+STU00977,Computing,BSc Computer Science,2
+STU02108,Computing,BSc Data Analytics,2
+STU04267,Business,BSc Accounting and Finance,2
+STU00959,Arts,BA Psychology,2
+STU04249,Arts,BA Psychology,2
+STU02113,Arts,BA Psychology,2
+STU02127,Business,BSc Accounting and Finance,2
+STU02129,Computing,BSc Computer Science,2
+STU02132,Arts,BA Psychology,2
+STU03302,Business,BBA Business Management,2
+STU00845,Computing,BSc Computer Science,2
+STU02207,Computing,BSc Data Analytics,2
+STU00829,Arts,BA Economics,2
+STU04464,Science,BSc Biological Science,2
+STU00698,Engineering,BEng Electrical Engineering,2
+STU00687,Engineering,BEng Mechanical Engineering,2
+STU03132,Engineering,BEng Mechanical Engineering,2
+STU04504,Science,BSc Environmental Science,2
+STU04505,Computing,BSc Computer Science,2
+STU02324,Science,BSc Biological Science,2
+STU03075,Engineering,BEng Electrical Engineering,2
+STU04546,Science,BSc Environmental Science,2
+STU03071,Engineering,BEng Mechanical Engineering,2
+STU03061,Business,BBA Business Management,2
+STU04569,Business,BSc Accounting and Finance,2
+STU00589,Arts,BA Economics,2
+STU02386,Arts,BA Economics,2
+STU00584,Computing,BSc Computer Science,2
+STU02398,Business,BBA Business Management,2
+STU03151,Science,BSc Environmental Science,2
+STU02277,Business,BBA Business Management,2
+STU04328,Engineering,BEng Mechanical Engineering,2
+STU04450,Arts,BA Economics,2
+STU00823,Computing,BSc Data Analytics,2
+STU02081,Arts,BA Economics,2
+STU03264,Arts,BA Economics,2
+STU04354,Engineering,BEng Mechanical Engineering,2
+STU04355,Engineering,BEng Mechanical Engineering,2
+STU02223,Computing,BSc Computer Science,2
+STU02225,Engineering,BEng Mechanical Engineering,2
+STU04368,Computing,BSc Data Analytics,2
+STU00786,Engineering,BEng Electrical Engineering,2
+STU00781,Arts,BA Economics,2
+STU00761,Computing,BSc Data Analytics,2
+STU03198,Arts,BA Economics,2
+STU02259,Computing,BSc Computer Science,2
+STU00745,Science,BSc Environmental Science,2
+STU00741,Arts,BA Economics,2
+STU01006,Arts,BA Psychology,2
+STU00817,Computing,BSc Computer Science,2
+STU04215,Science,BSc Biological Science,2
+STU01798,Computing,BSc Data Analytics,2
+STU01458,Engineering,BEng Mechanical Engineering,2
+STU03894,Business,BBA Business Management,2
+STU01452,Computing,BSc Computer Science,2
+STU02738,Computing,BSc Data Analytics,2
+STU03902,Arts,BA Psychology,2
+STU03903,Engineering,BEng Electrical Engineering,2
+STU01796,Business,BBA Business Management,2
+STU03933,Science,BSc Environmental Science,2
+STU01474,Business,BBA Business Management,2
+STU01394,Science,BSc Environmental Science,2
+STU01824,Arts,BA Economics,2
+STU01382,Business,BBA Business Management,2
+STU01376,Arts,BA Psychology,2
+STU01826,Arts,BA Psychology,2
+STU03569,Science,BSc Environmental Science,2
+STU01364,Business,BBA Business Management,2
+STU01764,Science,BSc Biological Science,2
+STU01484,Computing,BSc Data Analytics,2
+STU03959,Computing,BSc Computer Science,2
+STU01520,Engineering,BEng Mechanical Engineering,2
+STU01581,Business,BBA Business Management,2
+STU01571,Computing,BSc Computer Science,2
+STU01694,Business,BSc Accounting and Finance,2
+STU03675,Science,BSc Biological Science,2
+STU03800,Computing,BSc Computer Science,2
+STU01534,Computing,BSc Data Analytics,2
+STU03819,Science,BSc Biological Science,2
+STU01519,Engineering,BEng Mechanical Engineering,2
+STU01489,Computing,BSc Data Analytics,2
+STU03831,Arts,BA Economics,2
+STU03640,Science,BSc Biological Science,2
+STU03633,Computing,BSc Computer Science,2
+STU03632,Engineering,BEng Electrical Engineering,2
+STU01741,Engineering,BEng Mechanical Engineering,2
+STU01742,Science,BSc Environmental Science,2
+STU03860,Engineering,BEng Mechanical Engineering,2
+STU01355,Business,BBA Business Management,2
+STU01857,Business,BSc Accounting and Finance,2
+STU03382,Science,BSc Environmental Science,2
+STU04150,Business,BSc Accounting and Finance,2
+STU01169,Arts,BA Psychology,2
+STU04105,Computing,BSc Computer Science,2
+STU04112,Engineering,BEng Mechanical Engineering,2
+STU04125,Science,BSc Environmental Science,2
+STU04131,Computing,BSc Computer Science,2
+STU02022,Science,BSc Biological Science,2
+STU04146,Business,BBA Business Management,2
+STU01097,Arts,BA Economics,2
+STU01963,Computing,BSc Data Analytics,2
+STU03418,Arts,BA Economics,2
+STU04170,Science,BSc Biological Science,2
+STU03409,Science,BSc Biological Science,2
+STU01084,Engineering,BEng Electrical Engineering,2
+STU02051,Computing,BSc Data Analytics,2
+STU01059,Engineering,BEng Mechanical Engineering,2
+STU02403,Science,BSc Environmental Science,2
+STU01983,Computing,BSc Computer Science,2
+STU01962,Arts,BA Psychology,2
+STU03548,Arts,BA Economics,2
+STU01276,Science,BSc Environmental Science,2
+STU01867,Computing,BSc Data Analytics,2
+STU01325,Arts,BA Economics,2
+STU03544,Science,BSc Environmental Science,2
+STU03984,Science,BSc Biological Science,2
+STU01879,Science,BSc Environmental Science,2
+STU01300,Computing,BSc Computer Science,2
+STU01296,Engineering,BEng Electrical Engineering,2
+STU01275,Science,BSc Environmental Science,2
+STU01183,Science,BSc Biological Science,2
+STU01909,Computing,BSc Computer Science,2
+STU01920,Engineering,BEng Electrical Engineering,2
+STU01928,Computing,BSc Data Analytics,2
+STU01230,Business,BBA Business Management,2
+STU04052,Business,BSc Accounting and Finance,2
+STU03475,Business,BBA Business Management,2
+STU01954,Engineering,BEng Mechanical Engineering,2
+STU03385,Science,BSc Environmental Science,2
+STU03740,Arts,BA Economics,2
+STU02671,Science,BSc Environmental Science,2
+STU02664,Engineering,BEng Mechanical Engineering,2
+STU02470,Business,BBA Business Management,2
+STU00415,Computing,BSc Computer Science,2
+STU04764,Business,BBA Business Management,2
+STU00078,Business,BBA Business Management,2
+STU00141,Arts,BA Psychology,2
+STU04947,Business,BSc Accounting and Finance,2
+STU00422,Science,BSc Biological Science,2
+STU02983,Arts,BA Economics,2
+STU04948,Engineering,BEng Electrical Engineering,2
+STU00287,Computing,BSc Data Analytics,2
+STU04897,Arts,BA Economics,2
+STU02940,Computing,BSc Data Analytics,2
+STU02604,Engineering,BEng Electrical Engineering,2
+STU02990,Engineering,BEng Mechanical Engineering,2
+STU02925,Engineering,BEng Mechanical Engineering,2
+STU04782,Engineering,BEng Electrical Engineering,2
+STU00052,Computing,BSc Data Analytics,2
+STU00444,Engineering,BEng Mechanical Engineering,2
+STU00260,Engineering,BEng Electrical Engineering,2
+STU02446,Arts,BA Economics,2
+STU04893,Computing,BSc Computer Science,2
+STU00253,Computing,BSc Data Analytics,2
+STU02939,Arts,BA Psychology,2
+STU02977,Engineering,BEng Mechanical Engineering,2
+STU02546,Business,BSc Accounting and Finance,2
+STU04931,Computing,BSc Computer Science,2
+STU00346,Business,BBA Business Management,2
+STU00125,Arts,BA Economics,2
+STU04920,Engineering,BEng Electrical Engineering,2
+STU04712,Science,BSc Environmental Science,2
+STU02805,Computing,BSc Data Analytics,2
+STU00338,Business,BSc Accounting and Finance,2
+STU00369,Computing,BSc Computer Science,2
+STU02496,Business,BBA Business Management,2
+STU00378,Science,BSc Environmental Science,2
+STU04703,Engineering,BEng Electrical Engineering,2
+STU02515,Computing,BSc Data Analytics,2
+STU04682,Computing,BSc Data Analytics,2
+STU00102,Computing,BSc Data Analytics,2
+STU02967,Business,BBA Business Management,2
+STU00322,Computing,BSc Data Analytics,2
+STU02520,Arts,BA Psychology,2
+STU04748,Business,BBA Business Management,2
+STU02974,Arts,BA Psychology,2
+STU02652,Arts,BA Economics,2
+STU00138,Computing,BSc Computer Science,2
+STU04686,Science,BSc Environmental Science,2
+STU04940,Business,BSc Accounting and Finance,2
+STU00462,Computing,BSc Data Analytics,2
+STU00116,Engineering,BEng Electrical Engineering,2
+STU04801,Science,BSc Biological Science,2
+STU00225,Science,BSc Environmental Science,2
+STU02427,Computing,BSc Data Analytics,2
+STU02747,Business,BBA Business Management,2
+STU02746,Engineering,BEng Mechanical Engineering,2
+STU02710,Arts,BA Economics,2
+STU03012,Engineering,BEng Electrical Engineering,2
+STU00237,Science,BSc Biological Science,2
+STU00499,Arts,BA Psychology,2
+STU04833,Business,BSc Accounting and Finance,2
+STU02559,Computing,BSc Computer Science,2
+STU00476,Science,BSc Environmental Science,2
+STU02896,Engineering,BEng Electrical Engineering,2
+STU02886,Computing,BSc Data Analytics,2
+STU02564,Engineering,BEng Mechanical Engineering,2
+STU00522,Computing,BSc Data Analytics,2
+STU00195,Arts,BA Psychology,2
+STU02411,Engineering,BEng Electrical Engineering,2
+STU04843,Computing,BSc Computer Science,2
+STU04854,Computing,BSc Computer Science,2
+STU00482,Arts,BA Economics,2
+STU02715,Engineering,BEng Electrical Engineering,2
+STU03004,Arts,BA Psychology,2
+STU02586,Engineering,BEng Electrical Engineering,2
+STU02754,Science,BSc Biological Science,2
+STU03510,Business,BSc Accounting and Finance,1
+STU02863,Arts,BA Economics,1
+STU03472,Science,BSc Environmental Science,1
+STU02878,Arts,BA Psychology,1
+STU02843,Science,BSc Environmental Science,1
+STU03517,Computing,BSc Data Analytics,1
+STU02832,Science,BSc Environmental Science,1
+STU02818,Arts,BA Economics,1
+STU02816,Computing,BSc Computer Science,1
+STU02891,Computing,BSc Data Analytics,1
+STU02849,Business,BBA Business Management,1
+STU03519,Science,BSc Biological Science,1
+STU03549,Business,BSc Accounting and Finance,1
+STU03512,Engineering,BEng Electrical Engineering,1
+STU03516,Arts,BA Psychology,1
+STU03471,Business,BBA Business Management,1
+STU03467,Engineering,BEng Electrical Engineering,1
+STU02811,Engineering,BEng Electrical Engineering,1
+STU03466,Science,BSc Environmental Science,1
+STU02808,Business,BSc Accounting and Finance,1
+STU02839,Business,BBA Business Management,1
+STU03550,Science,BSc Biological Science,1
+STU03553,Arts,BA Psychology,1
+STU03547,Engineering,BEng Mechanical Engineering,1
+STU03503,Business,BSc Accounting and Finance,1
+STU03531,Business,BSc Accounting and Finance,1
+STU02828,Arts,BA Psychology,1
+STU03505,Computing,BSc Computer Science,1
+STU03529,Computing,BSc Data Analytics,1
+STU03498,Engineering,BEng Mechanical Engineering,1
+STU03496,Engineering,BEng Electrical Engineering,1
+STU03526,Business,BBA Business Management,1
+STU03494,Science,BSc Environmental Science,1
+STU03493,Business,BSc Accounting and Finance,1
+STU03491,Computing,BSc Data Analytics,1
+STU03514,Computing,BSc Data Analytics,1
+STU03477,Engineering,BEng Electrical Engineering,1
+STU03508,Arts,BA Economics,1
+STU02854,Computing,BSc Computer Science,1
+STU03525,Business,BBA Business Management,1
+STU03522,Business,BSc Accounting and Finance,1
+STU03509,Computing,BSc Computer Science,1
+STU03483,Science,BSc Environmental Science,1
+STU03481,Science,BSc Environmental Science,1
+STU03546,Science,BSc Biological Science,1
+STU02823,Computing,BSc Data Analytics,1
+STU03026,Science,BSc Biological Science,1
+STU02794,Engineering,BEng Electrical Engineering,1
+STU03554,Science,BSc Environmental Science,1
+STU03652,Computing,BSc Computer Science,1
+STU03678,Science,BSc Environmental Science,1
+STU03673,Engineering,BEng Electrical Engineering,1
+STU03666,Engineering,BEng Mechanical Engineering,1
+STU03662,Engineering,BEng Mechanical Engineering,1
+STU03659,Business,BSc Accounting and Finance,1
+STU03656,Engineering,BEng Mechanical Engineering,1
+STU03653,Engineering,BEng Mechanical Engineering,1
+STU02749,Engineering,BEng Mechanical Engineering,1
+STU03685,Arts,BA Psychology,1
+STU03649,Arts,BA Psychology,1
+STU03647,Science,BSc Biological Science,1
+STU03646,Engineering,BEng Electrical Engineering,1
+STU02751,Business,BBA Business Management,1
+STU03644,Engineering,BEng Mechanical Engineering,1
+STU02755,Arts,BA Psychology,1
+STU03642,Arts,BA Psychology,1
+STU03680,Science,BSc Environmental Science,1
+STU03687,Computing,BSc Data Analytics,1
+STU02760,Engineering,BEng Mechanical Engineering,1
+STU03718,Business,BBA Business Management,1
+STU03739,Science,BSc Biological Science,1
+STU03738,Engineering,BEng Electrical Engineering,1
+STU03735,Business,BSc Accounting and Finance,1
+STU03731,Science,BSc Environmental Science,1
+STU03729,Business,BSc Accounting and Finance,1
+STU03723,Science,BSc Environmental Science,1
+STU03722,Engineering,BEng Electrical Engineering,1
+STU03716,Business,BBA Business Management,1
+STU03698,Engineering,BEng Mechanical Engineering,1
+STU03712,Arts,BA Psychology,1
+STU03710,Arts,BA Economics,1
+STU03709,Engineering,BEng Mechanical Engineering,1
+STU02744,Arts,BA Psychology,1
+STU03707,Computing,BSc Data Analytics,1
+STU03706,Engineering,BEng Electrical Engineering,1
+STU02745,Computing,BSc Data Analytics,1
+STU03641,Science,BSc Environmental Science,1
+STU02763,Business,BSc Accounting and Finance,1
+STU03557,Science,BSc Environmental Science,1
+STU03455,Arts,BA Economics,1
+STU03584,Business,BSc Accounting and Finance,1
+STU03581,Arts,BA Economics,1
+STU03580,Computing,BSc Computer Science,1
+STU03579,Arts,BA Economics,1
+STU03578,Arts,BA Economics,1
+STU03577,Science,BSc Biological Science,1
+STU03576,Science,BSc Biological Science,1
+STU02799,Science,BSc Environmental Science,1
+STU03589,Science,BSc Biological Science,1
+STU02800,Business,BSc Accounting and Finance,1
+STU02802,Engineering,BEng Mechanical Engineering,1
+STU03575,Arts,BA Psychology,1
+STU03571,Science,BSc Environmental Science,1
+STU02806,Arts,BA Psychology,1
+STU03566,Business,BBA Business Management,1
+STU03564,Science,BSc Environmental Science,1
+STU03586,Business,BBA Business Management,1
+STU02793,Science,BSc Environmental Science,1
+STU02772,Computing,BSc Computer Science,1
+STU03624,Engineering,BEng Mechanical Engineering,1
+STU02779,Business,BSc Accounting and Finance,1
+STU02780,Computing,BSc Computer Science,1
+STU02782,Arts,BA Psychology,1
+STU02784,Arts,BA Economics,1
+STU03629,Arts,BA Economics,1
+STU03626,Science,BSc Environmental Science,1
+STU03625,Arts,BA Economics,1
+STU03620,Computing,BSc Computer Science,1
+STU02789,Computing,BSc Computer Science,1
+STU03618,Engineering,BEng Mechanical Engineering,1
+STU03610,Science,BSc Biological Science,1
+STU02788,Computing,BSc Computer Science,1
+STU03605,Arts,BA Psychology,1
+STU03600,Science,BSc Biological Science,1
+STU03593,Arts,BA Psychology,1
+STU03592,Business,BBA Business Management,1
+STU03462,Arts,BA Psychology,1
+STU02901,Engineering,BEng Electrical Engineering,1
+STU02892,Engineering,BEng Electrical Engineering,1
+STU03158,Arts,BA Psychology,1
+STU03193,Science,BSc Biological Science,1
+STU03188,Engineering,BEng Mechanical Engineering,1
+STU03181,Business,BBA Business Management,1
+STU03178,Business,BBA Business Management,1
+STU02999,Engineering,BEng Mechanical Engineering,1
+STU03169,Arts,BA Economics,1
+STU03161,Computing,BSc Data Analytics,1
+STU03001,Science,BSc Environmental Science,1
+STU03272,Engineering,BEng Mechanical Engineering,1
+STU03155,Computing,BSc Computer Science,1
+STU03002,Science,BSc Biological Science,1
+STU03154,Science,BSc Environmental Science,1
+STU03150,Computing,BSc Data Analytics,1
+STU03003,Arts,BA Psychology,1
+STU03149,Arts,BA Psychology,1
+STU03146,Engineering,BEng Electrical Engineering,1
+STU02993,Computing,BSc Data Analytics,1
+STU03197,Business,BBA Business Management,1
+STU02992,Science,BSc Biological Science,1
+STU03205,Business,BBA Business Management,1
+STU02975,Computing,BSc Computer Science,1
+STU03261,Engineering,BEng Mechanical Engineering,1
+STU03257,Computing,BSc Data Analytics,1
+STU02978,Arts,BA Economics,1
+STU03254,Business,BSc Accounting and Finance,1
+STU02980,Engineering,BEng Mechanical Engineering,1
+STU03243,Arts,BA Economics,1
+STU03240,Computing,BSc Computer Science,1
+STU03235,Engineering,BEng Electrical Engineering,1
+STU03230,Arts,BA Economics,1
+STU03228,Business,BSc Accounting and Finance,1
+STU03224,Science,BSc Environmental Science,1
+STU03220,Engineering,BEng Mechanical Engineering,1
+STU03217,Computing,BSc Computer Science,1
+STU03207,Arts,BA Psychology,1
+STU03143,Engineering,BEng Mechanical Engineering,1
+STU03142,Engineering,BEng Mechanical Engineering,1
+STU03138,Engineering,BEng Mechanical Engineering,1
+STU03014,Science,BSc Environmental Science,1
+STU03055,Science,BSc Environmental Science,1
+STU03054,Business,BSc Accounting and Finance,1
+STU03051,Arts,BA Economics,1
+STU03050,Science,BSc Environmental Science,1
+STU03048,Science,BSc Environmental Science,1
+STU03045,Computing,BSc Data Analytics,1
+STU03016,Engineering,BEng Mechanical Engineering,1
+STU03043,Business,BSc Accounting and Finance,1
+STU03018,Business,BBA Business Management,1
+STU03041,Business,BSc Accounting and Finance,1
+STU03038,Computing,BSc Data Analytics,1
+STU03030,Arts,BA Economics,1
+STU03019,Engineering,BEng Electrical Engineering,1
+STU03024,Computing,BSc Data Analytics,1
+STU03029,Business,BBA Business Management,1
+STU03059,Business,BSc Accounting and Finance,1
+STU03070,Computing,BSc Computer Science,1
+STU03137,Engineering,BEng Electrical Engineering,1
+STU03013,Computing,BSc Computer Science,1
+STU03134,Computing,BSc Computer Science,1
+STU03007,Engineering,BEng Electrical Engineering,1
+STU03131,Business,BSc Accounting and Finance,1
+STU03010,Arts,BA Economics,1
+STU03125,Engineering,BEng Mechanical Engineering,1
+STU03119,Computing,BSc Computer Science,1
+STU03105,Science,BSc Environmental Science,1
+STU03104,Engineering,BEng Mechanical Engineering,1
+STU03097,Computing,BSc Data Analytics,1
+STU03096,Science,BSc Environmental Science,1
+STU03086,Business,BSc Accounting and Finance,1
+STU03011,Business,BSc Accounting and Finance,1
+STU03085,Business,BSc Accounting and Finance,1
+STU03073,Business,BBA Business Management,1
+STU03072,Engineering,BEng Mechanical Engineering,1
+STU03269,Computing,BSc Data Analytics,1
+STU03279,Arts,BA Psychology,1
+STU03454,Business,BSc Accounting and Finance,1
+STU03380,Business,BSc Accounting and Finance,1
+STU03403,Computing,BSc Data Analytics,1
+STU03397,Engineering,BEng Mechanical Engineering,1
+STU02913,Engineering,BEng Mechanical Engineering,1
+STU03396,Science,BSc Environmental Science,1
+STU03394,Computing,BSc Data Analytics,1
+STU03390,Science,BSc Biological Science,1
+STU03387,Science,BSc Environmental Science,1
+STU03379,Arts,BA Economics,1
+STU03742,Business,BSc Accounting and Finance,1
+STU03374,Engineering,BEng Electrical Engineering,1
+STU03371,Arts,BA Psychology,1
+STU03365,Computing,BSc Data Analytics,1
+STU02915,Engineering,BEng Mechanical Engineering,1
+STU02916,Engineering,BEng Mechanical Engineering,1
+STU02917,Science,BSc Biological Science,1
+STU03362,Science,BSc Environmental Science,1
+STU02911,Computing,BSc Data Analytics,1
+STU02908,Arts,BA Psychology,1
+STU03407,Business,BSc Accounting and Finance,1
+STU02907,Science,BSc Biological Science,1
+STU02893,Business,BSc Accounting and Finance,1
+STU03453,Engineering,BEng Mechanical Engineering,1
+STU03449,Science,BSc Biological Science,1
+STU03447,Business,BSc Accounting and Finance,1
+STU03444,Business,BBA Business Management,1
+STU03438,Science,BSc Biological Science,1
+STU03436,Science,BSc Biological Science,1
+STU03434,Business,BSc Accounting and Finance,1
+STU03429,Science,BSc Environmental Science,1
+STU03424,Business,BSc Accounting and Finance,1
+STU02899,Science,BSc Environmental Science,1
+STU03416,Engineering,BEng Mechanical Engineering,1
+STU03415,Engineering,BEng Electrical Engineering,1
+STU03414,Computing,BSc Computer Science,1
+STU03027,Computing,BSc Data Analytics,1
+STU02919,Arts,BA Economics,1
+STU03358,Arts,BA Economics,1
+STU03355,Arts,BA Psychology,1
+STU03319,Business,BBA Business Management,1
+STU03315,Engineering,BEng Mechanical Engineering,1
+STU03312,Engineering,BEng Mechanical Engineering,1
+STU03311,Engineering,BEng Electrical Engineering,1
+STU02959,Engineering,BEng Electrical Engineering,1
+STU03307,Business,BBA Business Management,1
+STU02961,Arts,BA Psychology,1
+STU02963,Arts,BA Psychology,1
+STU03303,Science,BSc Biological Science,1
+STU02966,Engineering,BEng Electrical Engineering,1
+STU03298,Arts,BA Psychology,1
+STU03297,Business,BBA Business Management,1
+STU02971,Science,BSc Biological Science,1
+STU03286,Engineering,BEng Mechanical Engineering,1
+STU03281,Computing,BSc Computer Science,1
+STU02973,Engineering,BEng Electrical Engineering,1
+STU02958,Engineering,BEng Mechanical Engineering,1
+STU03321,Computing,BSc Computer Science,1
+STU02933,Computing,BSc Data Analytics,1
+STU02955,Business,BBA Business Management,1
+STU03352,Arts,BA Psychology,1
+STU02936,Business,BBA Business Management,1
+STU02938,Science,BSc Environmental Science,1
+STU03347,Science,BSc Biological Science,1
+STU03346,Science,BSc Environmental Science,1
+STU03341,Engineering,BEng Electrical Engineering,1
+STU03338,Computing,BSc Computer Science,1
+STU03337,Engineering,BEng Electrical Engineering,1
+STU03334,Arts,BA Economics,1
+STU02943,Science,BSc Environmental Science,1
+STU03331,Science,BSc Biological Science,1
+STU03326,Science,BSc Environmental Science,1
+STU02945,Arts,BA Economics,1
+STU02947,Engineering,BEng Electrical Engineering,1
+STU03324,Science,BSc Biological Science,1
+STU00002,Science,BSc Environmental Science,1
+STU03897,Engineering,BEng Electrical Engineering,1
+STU03743,Arts,BA Psychology,1
+STU04336,Engineering,BEng Mechanical Engineering,1
+STU04578,Computing,BSc Data Analytics,1
+STU04575,Science,BSc Environmental Science,1
+STU04574,Arts,BA Economics,1
+STU04572,Computing,BSc Computer Science,1
+STU04568,Science,BSc Environmental Science,1
+STU04567,Science,BSc Environmental Science,1
+STU04563,Computing,BSc Computer Science,1
+STU04562,Engineering,BEng Mechanical Engineering,1
+STU04561,Engineering,BEng Mechanical Engineering,1
+STU04558,Arts,BA Economics,1
+STU04555,Science,BSc Environmental Science,1
+STU04554,Engineering,BEng Electrical Engineering,1
+STU04553,Computing,BSc Computer Science,1
+STU04547,Engineering,BEng Electrical Engineering,1
+STU04538,Science,BSc Environmental Science,1
+STU04533,Science,BSc Environmental Science,1
+STU04532,Computing,BSc Data Analytics,1
+STU04528,Computing,BSc Computer Science,1
+STU04527,Computing,BSc Computer Science,1
+STU04526,Engineering,BEng Mechanical Engineering,1
+STU04525,Arts,BA Economics,1
+STU04580,Business,BBA Business Management,1
+STU04582,Arts,BA Psychology,1
+STU04583,Computing,BSc Data Analytics,1
+STU04624,Computing,BSc Computer Science,1
+STU04654,Business,BBA Business Management,1
+STU04653,Business,BSc Accounting and Finance,1
+STU04651,Business,BSc Accounting and Finance,1
+STU04647,Science,BSc Environmental Science,1
+STU04646,Engineering,BEng Mechanical Engineering,1
+STU04636,Science,BSc Environmental Science,1
+STU04633,Business,BBA Business Management,1
+STU04630,Business,BSc Accounting and Finance,1
+STU04625,Business,BSc Accounting and Finance,1
+STU04623,Arts,BA Economics,1
+STU04585,Engineering,BEng Electrical Engineering,1
+STU04622,Arts,BA Psychology,1
+STU04615,Engineering,BEng Electrical Engineering,1
+STU04609,Arts,BA Economics,1
+STU04608,Engineering,BEng Mechanical Engineering,1
+STU04602,Arts,BA Psychology,1
+STU04601,Arts,BA Psychology,1
+STU04591,Science,BSc Biological Science,1
+STU04587,Business,BBA Business Management,1
+STU04586,Science,BSc Biological Science,1
+STU04523,Engineering,BEng Electrical Engineering,1
+STU04522,Science,BSc Biological Science,1
+STU04518,Computing,BSc Computer Science,1
+STU04378,Business,BBA Business Management,1
+STU04413,Business,BSc Accounting and Finance,1
+STU04405,Business,BBA Business Management,1
+STU04403,Business,BSc Accounting and Finance,1
+STU04394,Computing,BSc Computer Science,1
+STU04389,Business,BSc Accounting and Finance,1
+STU04388,Computing,BSc Computer Science,1
+STU04383,Business,BSc Accounting and Finance,1
+STU04381,Arts,BA Psychology,1
+STU04379,Computing,BSc Data Analytics,1
+STU04375,Business,BSc Accounting and Finance,1
+STU04425,Business,BSc Accounting and Finance,1
+STU04373,Business,BBA Business Management,1
+STU04372,Computing,BSc Data Analytics,1
+STU04367,Computing,BSc Data Analytics,1
+STU04364,Arts,BA Psychology,1
+STU04359,Science,BSc Biological Science,1
+STU04358,Business,BBA Business Management,1
+STU04352,Engineering,BEng Electrical Engineering,1
+STU04350,Business,BSc Accounting and Finance,1
+STU04349,Science,BSc Environmental Science,1
+STU04420,Computing,BSc Data Analytics,1
+STU04433,Arts,BA Economics,1
+STU04515,Arts,BA Psychology,1
+STU04475,Arts,BA Economics,1
+STU04508,Engineering,BEng Electrical Engineering,1
+STU04501,Science,BSc Biological Science,1
+STU04500,Business,BSc Accounting and Finance,1
+STU04498,Business,BSc Accounting and Finance,1
+STU04497,Business,BSc Accounting and Finance,1
+STU04489,Science,BSc Biological Science,1
+STU04486,Business,BSc Accounting and Finance,1
+STU04483,Arts,BA Economics,1
+STU04476,Business,BSc Accounting and Finance,1
+STU04472,Arts,BA Economics,1
+STU04434,Computing,BSc Data Analytics,1
+STU04468,Arts,BA Psychology,1
+STU04467,Science,BSc Environmental Science,1
+STU04456,Computing,BSc Computer Science,1
+STU04453,Engineering,BEng Mechanical Engineering,1
+STU04451,Arts,BA Economics,1
+STU04446,Engineering,BEng Mechanical Engineering,1
+STU04442,Business,BSc Accounting and Finance,1
+STU04441,Business,BSc Accounting and Finance,1
+STU04440,Business,BSc Accounting and Finance,1
+STU04655,Computing,BSc Data Analytics,1
+STU04660,Engineering,BEng Mechanical Engineering,1
+STU04663,Computing,BSc Data Analytics,1
+STU04904,Science,BSc Environmental Science,1
+STU04933,Arts,BA Economics,1
+STU04930,Business,BBA Business Management,1
+STU04928,Engineering,BEng Electrical Engineering,1
+STU04922,Arts,BA Economics,1
+STU04918,Business,BBA Business Management,1
+STU04917,Computing,BSc Data Analytics,1
+STU04916,Computing,BSc Data Analytics,1
+STU04913,Computing,BSc Computer Science,1
+STU04907,Business,BBA Business Management,1
+STU04899,Science,BSc Environmental Science,1
+STU04936,Engineering,BEng Electrical Engineering,1
+STU04896,Engineering,BEng Mechanical Engineering,1
+STU04894,Computing,BSc Computer Science,1
+STU04890,Engineering,BEng Mechanical Engineering,1
+STU04887,Science,BSc Biological Science,1
+STU04885,Computing,BSc Computer Science,1
+STU04882,Arts,BA Psychology,1
+STU04878,Engineering,BEng Mechanical Engineering,1
+STU04877,Engineering,BEng Mechanical Engineering,1
+STU04872,Arts,BA Psychology,1
+STU04935,Business,BSc Accounting and Finance,1
+STU04943,Arts,BA Economics,1
+STU04865,Arts,BA Economics,1
+STU04971,Arts,BA Economics,1
+STU04998,Arts,BA Economics,1
+STU04995,Science,BSc Biological Science,1
+STU04993,Arts,BA Psychology,1
+STU04991,Science,BSc Biological Science,1
+STU04989,Arts,BA Psychology,1
+STU04982,Arts,BA Psychology,1
+STU04981,Arts,BA Psychology,1
+STU04976,Arts,BA Economics,1
+STU04973,Arts,BA Economics,1
+STU04970,Arts,BA Economics,1
+STU04945,Computing,BSc Computer Science,1
+STU04968,Business,BSc Accounting and Finance,1
+STU04964,Business,BBA Business Management,1
+STU04963,Arts,BA Psychology,1
+STU04960,Arts,BA Psychology,1
+STU04959,Arts,BA Psychology,1
+STU04957,Computing,BSc Data Analytics,1
+STU04953,Science,BSc Environmental Science,1
+STU04952,Computing,BSc Computer Science,1
+STU04951,Business,BSc Accounting and Finance,1
+STU04867,Engineering,BEng Mechanical Engineering,1
+STU04863,Arts,BA Economics,1
+STU04666,Arts,BA Economics,1
+STU04702,Computing,BSc Computer Science,1
+STU04740,Engineering,BEng Electrical Engineering,1
+STU04734,Business,BBA Business Management,1
+STU04723,Arts,BA Psychology,1
+STU04721,Engineering,BEng Electrical Engineering,1
+STU04718,Arts,BA Psychology,1
+STU04711,Business,BBA Business Management,1
+STU04710,Engineering,BEng Mechanical Engineering,1
+STU04706,Business,BBA Business Management,1
+STU04704,Arts,BA Economics,1
+STU04700,Computing,BSc Computer Science,1
+STU04747,Science,BSc Environmental Science,1
+STU04698,Computing,BSc Computer Science,1
+STU04693,Arts,BA Psychology,1
+STU04687,Arts,BA Psychology,1
+STU04685,Engineering,BEng Electrical Engineering,1
+STU04681,Business,BSc Accounting and Finance,1
+STU04677,Engineering,BEng Electrical Engineering,1
+STU04676,Business,BSc Accounting and Finance,1
+STU04671,Computing,BSc Computer Science,1
+STU04669,Science,BSc Environmental Science,1
+STU04743,Engineering,BEng Mechanical Engineering,1
+STU04752,Computing,BSc Data Analytics,1
+STU04857,Arts,BA Economics,1
+STU04804,Science,BSc Environmental Science,1
+STU04851,Arts,BA Psychology,1
+STU04842,Computing,BSc Data Analytics,1
+STU04841,Science,BSc Environmental Science,1
+STU04838,Computing,BSc Computer Science,1
+STU04837,Computing,BSc Data Analytics,1
+STU04819,Engineering,BEng Electrical Engineering,1
+STU04816,Business,BBA Business Management,1
+STU04812,Business,BBA Business Management,1
+STU04807,Engineering,BEng Mechanical Engineering,1
+STU04796,Computing,BSc Data Analytics,1
+STU04754,Arts,BA Economics,1
+STU04792,Arts,BA Psychology,1
+STU04785,Arts,BA Economics,1
+STU04784,Science,BSc Environmental Science,1
+STU04778,Science,BSc Environmental Science,1
+STU04776,Computing,BSc Computer Science,1
+STU04774,Arts,BA Psychology,1
+STU04770,Computing,BSc Computer Science,1
+STU04763,Computing,BSc Computer Science,1
+STU04759,Engineering,BEng Mechanical Engineering,1
+STU04344,Business,BBA Business Management,1
+STU04335,Arts,BA Psychology,1
+STU03744,Engineering,BEng Mechanical Engineering,1
+STU04331,Computing,BSc Data Analytics,1
+STU03947,Computing,BSc Computer Science,1
+STU03946,Science,BSc Environmental Science,1
+STU03944,Arts,BA Psychology,1
+STU03943,Arts,BA Psychology,1
+STU03941,Engineering,BEng Electrical Engineering,1
+STU03940,Engineering,BEng Electrical Engineering,1
+STU03939,Science,BSc Environmental Science,1
+STU03938,Engineering,BEng Mechanical Engineering,1
+STU03932,Computing,BSc Computer Science,1
+STU03929,Science,BSc Biological Science,1
+STU03926,Engineering,BEng Electrical Engineering,1
+STU03924,Engineering,BEng Mechanical Engineering,1
+STU03922,Science,BSc Biological Science,1
+STU03914,Engineering,BEng Electrical Engineering,1
+STU03911,Business,BBA Business Management,1
+STU03909,Computing,BSc Data Analytics,1
+STU03908,Arts,BA Psychology,1
+STU03906,Science,BSc Environmental Science,1
+STU03905,Arts,BA Economics,1
+STU03892,Arts,BA Psychology,1
+STU03891,Engineering,BEng Electrical Engineering,1
+STU03949,Arts,BA Psychology,1
+STU03950,Computing,BSc Data Analytics,1
+STU03951,Business,BSc Accounting and Finance,1
+STU03993,Computing,BSc Data Analytics,1
+STU04014,Engineering,BEng Mechanical Engineering,1
+STU04011,Business,BSc Accounting and Finance,1
+STU04007,Business,BBA Business Management,1
+STU04006,Arts,BA Psychology,1
+STU04004,Engineering,BEng Mechanical Engineering,1
+STU04001,Business,BSc Accounting and Finance,1
+STU04000,Engineering,BEng Electrical Engineering,1
+STU03997,Computing,BSc Computer Science,1
+STU03996,Business,BSc Accounting and Finance,1
+STU03991,Science,BSc Environmental Science,1
+STU03953,Science,BSc Environmental Science,1
+STU03987,Business,BSc Accounting and Finance,1
+STU03983,Science,BSc Biological Science,1
+STU03981,Engineering,BEng Mechanical Engineering,1
+STU03980,Computing,BSc Data Analytics,1
+STU03979,Engineering,BEng Electrical Engineering,1
+STU03974,Business,BBA Business Management,1
+STU03969,Engineering,BEng Electrical Engineering,1
+STU03967,Science,BSc Environmental Science,1
+STU03963,Science,BSc Biological Science,1
+STU03889,Computing,BSc Data Analytics,1
+STU03888,Computing,BSc Data Analytics,1
+STU03887,Computing,BSc Computer Science,1
+STU03768,Science,BSc Environmental Science,1
+STU03792,Computing,BSc Data Analytics,1
+STU03791,Computing,BSc Data Analytics,1
+STU03790,Business,BSc Accounting and Finance,1
+STU03788,Computing,BSc Computer Science,1
+STU03785,Arts,BA Psychology,1
+STU03784,Science,BSc Environmental Science,1
+STU03783,Computing,BSc Data Analytics,1
+STU03781,Computing,BSc Computer Science,1
+STU03778,Arts,BA Economics,1
+STU03764,Science,BSc Biological Science,1
+STU03798,Computing,BSc Computer Science,1
+STU03760,Engineering,BEng Electrical Engineering,1
+STU03759,Computing,BSc Computer Science,1
+STU03757,Science,BSc Biological Science,1
+STU03754,Business,BBA Business Management,1
+STU03753,Arts,BA Psychology,1
+STU03751,Engineering,BEng Electrical Engineering,1
+STU03750,Arts,BA Psychology,1
+STU03746,Arts,BA Psychology,1
+STU03745,Business,BBA Business Management,1
+STU03794,Science,BSc Biological Science,1
+STU03799,Computing,BSc Computer Science,1
+STU03882,Business,BBA Business Management,1
+STU03842,Engineering,BEng Mechanical Engineering,1
+STU03873,Arts,BA Economics,1
+STU03867,Engineering,BEng Electrical Engineering,1
+STU03866,Science,BSc Environmental Science,1
+STU03863,Business,BBA Business Management,1
+STU03862,Science,BSc Biological Science,1
+STU03861,Engineering,BEng Electrical Engineering,1
+STU03857,Business,BSc Accounting and Finance,1
+STU03856,Science,BSc Environmental Science,1
+STU03844,Business,BSc Accounting and Finance,1
+STU03837,Computing,BSc Data Analytics,1
+STU03802,Engineering,BEng Electrical Engineering,1
+STU03836,Science,BSc Environmental Science,1
+STU03833,Arts,BA Economics,1
+STU03827,Business,BSc Accounting and Finance,1
+STU03826,Arts,BA Psychology,1
+STU03825,Engineering,BEng Electrical Engineering,1
+STU03822,Computing,BSc Computer Science,1
+STU03813,Science,BSc Biological Science,1
+STU03807,Computing,BSc Data Analytics,1
+STU03806,Arts,BA Economics,1
+STU04016,Computing,BSc Data Analytics,1
+STU04021,Computing,BSc Data Analytics,1
+STU04025,Engineering,BEng Mechanical Engineering,1
+STU04239,Science,BSc Environmental Science,1
+STU04263,Business,BBA Business Management,1
+STU04262,Business,BBA Business Management,1
+STU04259,Science,BSc Biological Science,1
+STU04257,Business,BSc Accounting and Finance,1
+STU04256,Business,BSc Accounting and Finance,1
+STU04254,Business,BSc Accounting and Finance,1
+STU04252,Business,BSc Accounting and Finance,1
+STU04248,Computing,BSc Data Analytics,1
+STU04243,Arts,BA Economics,1
+STU04236,Computing,BSc Computer Science,1
+STU04265,Engineering,BEng Electrical Engineering,1
+STU04228,Science,BSc Biological Science,1
+STU04226,Computing,BSc Data Analytics,1
+STU04225,Science,BSc Environmental Science,1
+STU04222,Engineering,BEng Electrical Engineering,1
+STU04221,Computing,BSc Data Analytics,1
+STU04220,Computing,BSc Data Analytics,1
+STU04219,Engineering,BEng Electrical Engineering,1
+STU04214,Science,BSc Environmental Science,1
+STU04208,Arts,BA Psychology,1
+STU04264,Science,BSc Environmental Science,1
+STU04266,Arts,BA Psychology,1
+STU04203,Business,BSc Accounting and Finance,1
+STU04302,Science,BSc Biological Science,1
+STU04330,Arts,BA Economics,1
+STU04323,Engineering,BEng Mechanical Engineering,1
+STU04320,Computing,BSc Computer Science,1
+STU04319,Arts,BA Economics,1
+STU04317,Arts,BA Psychology,1
+STU04316,Business,BBA Business Management,1
+STU04308,Science,BSc Environmental Science,1
+STU04307,Science,BSc Environmental Science,1
+STU04303,Computing,BSc Data Analytics,1
+STU04300,Computing,BSc Computer Science,1
+STU04270,Engineering,BEng Electrical Engineering,1
+STU04296,Arts,BA Psychology,1
+STU04295,Arts,BA Psychology,1
+STU04287,Science,BSc Environmental Science,1
+STU04281,Engineering,BEng Mechanical Engineering,1
+STU04280,Arts,BA Economics,1
+STU04277,Computing,BSc Computer Science,1
+STU04276,Science,BSc Environmental Science,1
+STU04273,Arts,BA Psychology,1
+STU04271,Science,BSc Environmental Science,1
+STU04205,Business,BBA Business Management,1
+STU04201,Science,BSc Biological Science,1
+STU04026,Computing,BSc Data Analytics,1
+STU04067,Arts,BA Economics,1
+STU04091,Science,BSc Environmental Science,1
+STU04090,Arts,BA Psychology,1
+STU04087,Business,BBA Business Management,1
+STU04085,Engineering,BEng Electrical Engineering,1
+STU04084,Science,BSc Environmental Science,1
+STU04083,Science,BSc Environmental Science,1
+STU04081,Arts,BA Psychology,1
+STU04074,Arts,BA Psychology,1
+STU04070,Computing,BSc Data Analytics,1
+STU04065,Science,BSc Environmental Science,1
+STU04103,Computing,BSc Data Analytics,1
+STU04063,Science,BSc Biological Science,1
+STU04053,Science,BSc Environmental Science,1
+STU04051,Business,BSc Accounting and Finance,1
+STU04050,Engineering,BEng Mechanical Engineering,1
+STU04049,Business,BSc Accounting and Finance,1
+STU04040,Business,BSc Accounting and Finance,1
+STU04037,Science,BSc Biological Science,1
+STU04031,Engineering,BEng Electrical Engineering,1
+STU04030,Engineering,BEng Mechanical Engineering,1
+STU04095,Arts,BA Psychology,1
+STU04106,Engineering,BEng Mechanical Engineering,1
+STU04197,Engineering,BEng Electrical Engineering,1
+STU04158,Business,BSc Accounting and Finance,1
+STU04196,Engineering,BEng Mechanical Engineering,1
+STU04194,Computing,BSc Computer Science,1
+STU04193,Science,BSc Environmental Science,1
+STU04191,Engineering,BEng Mechanical Engineering,1
+STU04188,Business,BBA Business Management,1
+STU04182,Business,BSc Accounting and Finance,1
+STU04178,Science,BSc Environmental Science,1
+STU04175,Engineering,BEng Mechanical Engineering,1
+STU04163,Engineering,BEng Electrical Engineering,1
+STU04157,Science,BSc Environmental Science,1
+STU04117,Computing,BSc Computer Science,1
+STU04152,Engineering,BEng Electrical Engineering,1
+STU04149,Arts,BA Economics,1
+STU04147,Engineering,BEng Mechanical Engineering,1
+STU04145,Computing,BSc Data Analytics,1
+STU04141,Science,BSc Environmental Science,1
+STU04135,Arts,BA Psychology,1
+STU04134,Engineering,BEng Electrical Engineering,1
+STU04128,Computing,BSc Computer Science,1
+STU04119,Business,BBA Business Management,1
+STU02739,Engineering,BEng Mechanical Engineering,1
+STU02532,Arts,BA Economics,1
+STU02736,Computing,BSc Data Analytics,1
+STU01077,Science,BSc Environmental Science,1
+STU00969,Arts,BA Psychology,1
+STU00962,Engineering,BEng Mechanical Engineering,1
+STU00954,Engineering,BEng Mechanical Engineering,1
+STU00952,Business,BSc Accounting and Finance,1
+STU00951,Computing,BSc Computer Science,1
+STU00950,Business,BBA Business Management,1
+STU00948,Computing,BSc Data Analytics,1
+STU00946,Computing,BSc Data Analytics,1
+STU00943,Arts,BA Psychology,1
+STU00942,Engineering,BEng Mechanical Engineering,1
+STU00936,Arts,BA Psychology,1
+STU00933,Business,BBA Business Management,1
+STU00921,Arts,BA Economics,1
+STU00920,Science,BSc Biological Science,1
+STU00918,Science,BSc Environmental Science,1
+STU00917,Engineering,BEng Electrical Engineering,1
+STU00916,Engineering,BEng Mechanical Engineering,1
+STU00912,Computing,BSc Data Analytics,1
+STU00903,Business,BBA Business Management,1
+STU00900,Science,BSc Biological Science,1
+STU00899,Computing,BSc Computer Science,1
+STU00972,Engineering,BEng Mechanical Engineering,1
+STU00978,Engineering,BEng Electrical Engineering,1
+STU00980,Engineering,BEng Electrical Engineering,1
+STU01024,Arts,BA Economics,1
+STU01072,Business,BBA Business Management,1
+STU01055,Computing,BSc Computer Science,1
+STU01054,Arts,BA Psychology,1
+STU01050,Computing,BSc Data Analytics,1
+STU01046,Computing,BSc Data Analytics,1
+STU01042,Arts,BA Economics,1
+STU01040,Arts,BA Economics,1
+STU01039,Engineering,BEng Mechanical Engineering,1
+STU01029,Engineering,BEng Electrical Engineering,1
+STU01014,Business,BSc Accounting and Finance,1
+STU00984,Science,BSc Biological Science,1
+STU01012,Science,BSc Environmental Science,1
+STU01010,Engineering,BEng Electrical Engineering,1
+STU01007,Arts,BA Economics,1
+STU01002,Science,BSc Environmental Science,1
+STU00999,Arts,BA Psychology,1
+STU00996,Science,BSc Biological Science,1
+STU00995,Engineering,BEng Electrical Engineering,1
+STU00989,Business,BBA Business Management,1
+STU00986,Science,BSc Biological Science,1
+STU00891,Computing,BSc Computer Science,1
+STU00877,Engineering,BEng Electrical Engineering,1
+STU00873,Computing,BSc Data Analytics,1
+STU00767,Science,BSc Biological Science,1
+STU00790,Computing,BSc Computer Science,1
+STU00789,Engineering,BEng Electrical Engineering,1
+STU00788,Science,BSc Biological Science,1
+STU00787,Computing,BSc Computer Science,1
+STU00785,Engineering,BEng Mechanical Engineering,1
+STU00784,Computing,BSc Data Analytics,1
+STU00776,Arts,BA Psychology,1
+STU00775,Arts,BA Economics,1
+STU00771,Science,BSc Biological Science,1
+STU00764,Arts,BA Psychology,1
+STU00793,Science,BSc Environmental Science,1
+STU00763,Arts,BA Psychology,1
+STU00762,Engineering,BEng Electrical Engineering,1
+STU00759,Computing,BSc Data Analytics,1
+STU00758,Business,BSc Accounting and Finance,1
+STU00755,Engineering,BEng Electrical Engineering,1
+STU00754,Arts,BA Psychology,1
+STU00749,Business,BSc Accounting and Finance,1
+STU00748,Business,BSc Accounting and Finance,1
+STU00747,Engineering,BEng Electrical Engineering,1
+STU00792,Engineering,BEng Mechanical Engineering,1
+STU00795,Engineering,BEng Mechanical Engineering,1
+STU00871,Engineering,BEng Mechanical Engineering,1
+STU00835,Arts,BA Economics,1
+STU00866,Science,BSc Biological Science,1
+STU00864,Science,BSc Environmental Science,1
+STU00863,Computing,BSc Data Analytics,1
+STU00858,Computing,BSc Computer Science,1
+STU00856,Arts,BA Economics,1
+STU00854,Business,BBA Business Management,1
+STU00853,Arts,BA Psychology,1
+STU00849,Arts,BA Economics,1
+STU00843,Arts,BA Psychology,1
+STU00834,Computing,BSc Data Analytics,1
+STU00798,Engineering,BEng Mechanical Engineering,1
+STU00828,Arts,BA Economics,1
+STU00827,Science,BSc Biological Science,1
+STU00826,Computing,BSc Computer Science,1
+STU00822,Science,BSc Biological Science,1
+STU00815,Science,BSc Environmental Science,1
+STU00814,Business,BBA Business Management,1
+STU00813,Science,BSc Biological Science,1
+STU00812,Arts,BA Economics,1
+STU00808,Computing,BSc Data Analytics,1
+STU01073,Science,BSc Environmental Science,1
+STU01086,Arts,BA Economics,1
+STU01432,Computing,BSc Data Analytics,1
+STU01087,Arts,BA Economics,1
+STU01344,Engineering,BEng Electrical Engineering,1
+STU01343,Computing,BSc Data Analytics,1
+STU01342,Computing,BSc Data Analytics,1
+STU01331,Engineering,BEng Mechanical Engineering,1
+STU01329,Science,BSc Biological Science,1
+STU01324,Arts,BA Economics,1
+STU01316,Business,BBA Business Management,1
+STU01313,Science,BSc Environmental Science,1
+STU01312,Business,BSc Accounting and Finance,1
+STU01304,Arts,BA Economics,1
+STU01295,Arts,BA Psychology,1
+STU01290,Science,BSc Biological Science,1
+STU01287,Arts,BA Psychology,1
+STU01284,Arts,BA Economics,1
+STU01282,Science,BSc Environmental Science,1
+STU01280,Arts,BA Economics,1
+STU01269,Arts,BA Psychology,1
+STU01265,Business,BBA Business Management,1
+STU01261,Business,BBA Business Management,1
+STU01260,Arts,BA Economics,1
+STU01247,Arts,BA Economics,1
+STU01345,Computing,BSc Data Analytics,1
+STU01346,Arts,BA Psychology,1
+STU01350,Engineering,BEng Electrical Engineering,1
+STU01397,Science,BSc Biological Science,1
+STU01429,Business,BBA Business Management,1
+STU01427,Science,BSc Biological Science,1
+STU01423,Engineering,BEng Electrical Engineering,1
+STU01419,Arts,BA Economics,1
+STU01414,Science,BSc Environmental Science,1
+STU01406,Computing,BSc Data Analytics,1
+STU01405,Computing,BSc Data Analytics,1
+STU01404,Business,BSc Accounting and Finance,1
+STU01400,Business,BBA Business Management,1
+STU01396,Engineering,BEng Electrical Engineering,1
+STU01353,Engineering,BEng Mechanical Engineering,1
+STU01384,Arts,BA Economics,1
+STU01373,Engineering,BEng Mechanical Engineering,1
+STU01368,Engineering,BEng Mechanical Engineering,1
+STU01367,Business,BSc Accounting and Finance,1
+STU01366,Computing,BSc Computer Science,1
+STU01361,Computing,BSc Computer Science,1
+STU01358,Computing,BSc Data Analytics,1
+STU01357,Business,BSc Accounting and Finance,1
+STU01356,Engineering,BEng Mechanical Engineering,1
+STU01239,Business,BBA Business Management,1
+STU01237,Computing,BSc Computer Science,1
+STU01236,Business,BSc Accounting and Finance,1
+STU01115,Computing,BSc Data Analytics,1
+STU01151,Business,BSc Accounting and Finance,1
+STU01149,Science,BSc Biological Science,1
+STU01144,Arts,BA Economics,1
+STU01137,Science,BSc Environmental Science,1
+STU01133,Science,BSc Environmental Science,1
+STU01131,Engineering,BEng Mechanical Engineering,1
+STU01129,Engineering,BEng Electrical Engineering,1
+STU01125,Arts,BA Economics,1
+STU01123,Business,BBA Business Management,1
+STU01112,Business,BBA Business Management,1
+STU01162,Engineering,BEng Mechanical Engineering,1
+STU01110,Computing,BSc Computer Science,1
+STU01107,Business,BBA Business Management,1
+STU01103,Arts,BA Psychology,1
+STU01102,Engineering,BEng Mechanical Engineering,1
+STU01096,Computing,BSc Computer Science,1
+STU01092,Engineering,BEng Mechanical Engineering,1
+STU01091,Engineering,BEng Electrical Engineering,1
+STU01090,Computing,BSc Data Analytics,1
+STU01089,Science,BSc Biological Science,1
+STU01159,Business,BSc Accounting and Finance,1
+STU01170,Arts,BA Psychology,1
+STU01232,Science,BSc Environmental Science,1
+STU01200,Science,BSc Biological Science,1
+STU01231,Arts,BA Economics,1
+STU01224,Science,BSc Biological Science,1
+STU01221,Science,BSc Biological Science,1
+STU01216,Computing,BSc Data Analytics,1
+STU01213,Engineering,BEng Mechanical Engineering,1
+STU01209,Business,BBA Business Management,1
+STU01208,Science,BSc Environmental Science,1
+STU01204,Science,BSc Environmental Science,1
+STU01202,Engineering,BEng Mechanical Engineering,1
+STU01197,Science,BSc Environmental Science,1
+STU01173,Business,BSc Accounting and Finance,1
+STU01194,Science,BSc Environmental Science,1
+STU01192,Business,BBA Business Management,1
+STU01190,Computing,BSc Computer Science,1
+STU01181,Science,BSc Biological Science,1
+STU01179,Business,BBA Business Management,1
+STU01178,Computing,BSc Data Analytics,1
+STU01177,Business,BSc Accounting and Finance,1
+STU01176,Business,BSc Accounting and Finance,1
+STU01175,Computing,BSc Computer Science,1
+STU00743,Science,BSc Biological Science,1
+STU00742,Science,BSc Environmental Science,1
+STU00737,Science,BSc Environmental Science,1
+STU00735,Business,BBA Business Management,1
+STU00250,Computing,BSc Computer Science,1
+STU00248,Engineering,BEng Mechanical Engineering,1
+STU00244,Science,BSc Biological Science,1
+STU00242,Engineering,BEng Electrical Engineering,1
+STU00239,Business,BSc Accounting and Finance,1
+STU00229,Engineering,BEng Electrical Engineering,1
+STU00226,Business,BSc Accounting and Finance,1
+STU00222,Engineering,BEng Mechanical Engineering,1
+STU00220,Arts,BA Psychology,1
+STU00216,Business,BBA Business Management,1
+STU00215,Science,BSc Environmental Science,1
+STU00206,Business,BBA Business Management,1
+STU00203,Engineering,BEng Mechanical Engineering,1
+STU00197,Business,BSc Accounting and Finance,1
+STU00193,Science,BSc Biological Science,1
+STU00192,Science,BSc Biological Science,1
+STU00189,Business,BBA Business Management,1
+STU00186,Engineering,BEng Mechanical Engineering,1
+STU00185,Engineering,BEng Mechanical Engineering,1
+STU00177,Science,BSc Environmental Science,1
+STU00174,Science,BSc Environmental Science,1
+STU00251,Computing,BSc Data Analytics,1
+STU00252,Engineering,BEng Mechanical Engineering,1
+STU00258,Computing,BSc Data Analytics,1
+STU00304,Arts,BA Economics,1
+STU00351,Engineering,BEng Electrical Engineering,1
+STU00347,Arts,BA Psychology,1
+STU00345,Arts,BA Psychology,1
+STU00342,Business,BBA Business Management,1
+STU00337,Arts,BA Psychology,1
+STU00335,Engineering,BEng Mechanical Engineering,1
+STU00314,Business,BBA Business Management,1
+STU00313,Computing,BSc Data Analytics,1
+STU00309,Business,BSc Accounting and Finance,1
+STU00301,Business,BSc Accounting and Finance,1
+STU00263,Business,BBA Business Management,1
+STU00296,Engineering,BEng Electrical Engineering,1
+STU00292,Business,BBA Business Management,1
+STU00290,Engineering,BEng Mechanical Engineering,1
+STU00285,Engineering,BEng Mechanical Engineering,1
+STU00284,Engineering,BEng Mechanical Engineering,1
+STU00282,Engineering,BEng Mechanical Engineering,1
+STU00279,Computing,BSc Computer Science,1
+STU00267,Engineering,BEng Mechanical Engineering,1
+STU00265,Arts,BA Psychology,1
+STU00171,Computing,BSc Data Analytics,1
+STU00169,Business,BSc Accounting and Finance,1
+STU00167,Business,BSc Accounting and Finance,1
+STU00034,Engineering,BEng Electrical Engineering,1
+STU00058,Computing,BSc Data Analytics,1
+STU00054,Engineering,BEng Mechanical Engineering,1
+STU00051,Science,BSc Environmental Science,1
+STU00049,Science,BSc Biological Science,1
+STU00048,Arts,BA Economics,1
+STU00041,Computing,BSc Data Analytics,1
+STU00040,Science,BSc Biological Science,1
+STU00039,Business,BBA Business Management,1
+STU00037,Arts,BA Economics,1
+STU00032,Business,BBA Business Management,1
+STU00075,Science,BSc Biological Science,1
+STU00031,Engineering,BEng Mechanical Engineering,1
+STU00030,Engineering,BEng Mechanical Engineering,1
+STU00026,Science,BSc Biological Science,1
+STU00025,Science,BSc Environmental Science,1
+STU00021,Engineering,BEng Electrical Engineering,1
+STU00020,Engineering,BEng Mechanical Engineering,1
+STU00017,Engineering,BEng Electrical Engineering,1
+STU00016,Science,BSc Environmental Science,1
+STU00015,Science,BSc Environmental Science,1
+STU00069,Computing,BSc Computer Science,1
+STU00076,Engineering,BEng Mechanical Engineering,1
+STU00166,Arts,BA Economics,1
+STU00118,Computing,BSc Data Analytics,1
+STU00162,Science,BSc Biological Science,1
+STU00157,Computing,BSc Data Analytics,1
+STU00155,Engineering,BEng Mechanical Engineering,1
+STU00154,Business,BBA Business Management,1
+STU00147,Computing,BSc Computer Science,1
+STU00134,Engineering,BEng Electrical Engineering,1
+STU00132,Engineering,BEng Electrical Engineering,1
+STU00129,Engineering,BEng Electrical Engineering,1
+STU00128,Science,BSc Environmental Science,1
+STU00114,Engineering,BEng Mechanical Engineering,1
+STU00082,Engineering,BEng Mechanical Engineering,1
+STU00113,Engineering,BEng Electrical Engineering,1
+STU00112,Science,BSc Environmental Science,1
+STU00110,Science,BSc Environmental Science,1
+STU00109,Engineering,BEng Mechanical Engineering,1
+STU00105,Science,BSc Environmental Science,1
+STU00103,Arts,BA Economics,1
+STU00098,Science,BSc Biological Science,1
+STU00094,Business,BSc Accounting and Finance,1
+STU00092,Arts,BA Economics,1
+STU00356,Arts,BA Psychology,1
+STU00357,Computing,BSc Data Analytics,1
+STU00358,Arts,BA Economics,1
+STU00622,Engineering,BEng Mechanical Engineering,1
+STU00653,Business,BBA Business Management,1
+STU00648,Engineering,BEng Electrical Engineering,1
+STU00647,Engineering,BEng Mechanical Engineering,1
+STU00639,Science,BSc Environmental Science,1
+STU00638,Business,BBA Business Management,1
+STU00634,Business,BSc Accounting and Finance,1
+STU00626,Business,BBA Business Management,1
+STU00624,Engineering,BEng Mechanical Engineering,1
+STU00623,Computing,BSc Data Analytics,1
+STU00618,Business,BBA Business Management,1
+STU00657,Science,BSc Environmental Science,1
+STU00615,Science,BSc Biological Science,1
+STU00611,Arts,BA Economics,1
+STU00610,Arts,BA Economics,1
+STU00609,Arts,BA Psychology,1
+STU00602,Science,BSc Environmental Science,1
+STU00599,Science,BSc Biological Science,1
+STU00595,Business,BSc Accounting and Finance,1
+STU00594,Arts,BA Psychology,1
+STU00590,Arts,BA Economics,1
+STU00656,Engineering,BEng Electrical Engineering,1
+STU00660,Business,BBA Business Management,1
+STU00586,Arts,BA Psychology,1
+STU00695,Computing,BSc Computer Science,1
+STU00728,Computing,BSc Computer Science,1
+STU00721,Computing,BSc Data Analytics,1
+STU00719,Business,BBA Business Management,1
+STU00707,Computing,BSc Computer Science,1
+STU00703,Computing,BSc Data Analytics,1
+STU00702,Science,BSc Biological Science,1
+STU00701,Engineering,BEng Electrical Engineering,1
+STU00699,Computing,BSc Computer Science,1
+STU00697,Science,BSc Environmental Science,1
+STU00694,Arts,BA Psychology,1
+STU00661,Computing,BSc Data Analytics,1
+STU00691,Arts,BA Psychology,1
+STU00690,Science,BSc Environmental Science,1
+STU00689,Engineering,BEng Mechanical Engineering,1
+STU00686,Arts,BA Economics,1
+STU00685,Computing,BSc Data Analytics,1
+STU00683,Arts,BA Psychology,1
+STU00682,Computing,BSc Data Analytics,1
+STU00667,Engineering,BEng Electrical Engineering,1
+STU00662,Science,BSc Environmental Science,1
+STU00587,Science,BSc Biological Science,1
+STU00582,Arts,BA Economics,1
+STU00365,Computing,BSc Data Analytics,1
+STU00405,Engineering,BEng Mechanical Engineering,1
+STU00448,Arts,BA Psychology,1
+STU00441,Arts,BA Psychology,1
+STU00438,Arts,BA Psychology,1
+STU00435,Engineering,BEng Mechanical Engineering,1
+STU00425,Engineering,BEng Mechanical Engineering,1
+STU00419,Business,BBA Business Management,1
+STU00413,Business,BBA Business Management,1
+STU00409,Arts,BA Psychology,1
+STU00407,Engineering,BEng Mechanical Engineering,1
+STU00404,Arts,BA Psychology,1
+STU00455,Engineering,BEng Electrical Engineering,1
+STU00394,Engineering,BEng Electrical Engineering,1
+STU00392,Computing,BSc Data Analytics,1
+STU00391,Science,BSc Environmental Science,1
+STU00389,Arts,BA Economics,1
+STU00387,Computing,BSc Computer Science,1
+STU00385,Computing,BSc Computer Science,1
+STU00383,Arts,BA Psychology,1
+STU00382,Arts,BA Psychology,1
+STU00376,Computing,BSc Computer Science,1
+STU00453,Engineering,BEng Mechanical Engineering,1
+STU00456,Engineering,BEng Electrical Engineering,1
+STU00581,Computing,BSc Computer Science,1
+STU00523,Computing,BSc Data Analytics,1
+STU00580,Computing,BSc Data Analytics,1
+STU00575,Computing,BSc Computer Science,1
+STU00573,Business,BBA Business Management,1
+STU00557,Science,BSc Environmental Science,1
+STU00549,Engineering,BEng Electrical Engineering,1
+STU00540,Computing,BSc Computer Science,1
+STU00530,Arts,BA Psychology,1
+STU00526,Business,BSc Accounting and Finance,1
+STU00524,Arts,BA Economics,1
+STU00520,Engineering,BEng Electrical Engineering,1
+STU00458,Science,BSc Biological Science,1
+STU00517,Arts,BA Economics,1
+STU00503,Arts,BA Psychology,1
+STU00491,Arts,BA Psychology,1
+STU00488,Engineering,BEng Electrical Engineering,1
+STU00486,Business,BBA Business Management,1
+STU00481,Business,BBA Business Management,1
+STU00475,Science,BSc Biological Science,1
+STU00468,Engineering,BEng Electrical Engineering,1
+STU00465,Computing,BSc Computer Science,1
+STU01431,Engineering,BEng Mechanical Engineering,1
+STU01437,Engineering,BEng Mechanical Engineering,1
+STU02731,Arts,BA Psychology,1
+STU02406,Arts,BA Economics,1
+STU02326,Arts,BA Economics,1
+STU02325,Science,BSc Environmental Science,1
+STU02323,Business,BSc Accounting and Finance,1
+STU02322,Computing,BSc Computer Science,1
+STU02321,Computing,BSc Computer Science,1
+STU02319,Arts,BA Economics,1
+STU02317,Computing,BSc Computer Science,1
+STU02314,Computing,BSc Computer Science,1
+STU02306,Computing,BSc Computer Science,1
+STU02301,Business,BBA Business Management,1
+STU02286,Arts,BA Economics,1
+STU02285,Science,BSc Biological Science,1
+STU02283,Business,BSc Accounting and Finance,1
+STU02280,Science,BSc Biological Science,1
+STU02278,Computing,BSc Computer Science,1
+STU02275,Computing,BSc Data Analytics,1
+STU02273,Business,BBA Business Management,1
+STU02268,Science,BSc Environmental Science,1
+STU02267,Science,BSc Biological Science,1
+STU02265,Computing,BSc Data Analytics,1
+STU02261,Computing,BSc Computer Science,1
+STU02332,Arts,BA Economics,1
+STU02334,Arts,BA Economics,1
+STU02335,Engineering,BEng Electrical Engineering,1
+STU02372,Arts,BA Economics,1
+STU02404,Engineering,BEng Electrical Engineering,1
+STU02390,Arts,BA Economics,1
+STU02388,Arts,BA Psychology,1
+STU02387,Arts,BA Psychology,1
+STU02385,Computing,BSc Data Analytics,1
+STU02383,Arts,BA Psychology,1
+STU02381,Computing,BSc Data Analytics,1
+STU02375,Science,BSc Biological Science,1
+STU02373,Computing,BSc Computer Science,1
+STU02368,Computing,BSc Data Analytics,1
+STU02340,Computing,BSc Computer Science,1
+STU02366,Computing,BSc Computer Science,1
+STU02363,Arts,BA Psychology,1
+STU02361,Science,BSc Biological Science,1
+STU02358,Business,BBA Business Management,1
+STU02354,Engineering,BEng Mechanical Engineering,1
+STU02352,Science,BSc Environmental Science,1
+STU02349,Business,BBA Business Management,1
+STU02345,Engineering,BEng Electrical Engineering,1
+STU02342,Business,BSc Accounting and Finance,1
+STU02260,Arts,BA Psychology,1
+STU02258,Science,BSc Biological Science,1
+STU02257,Science,BSc Environmental Science,1
+STU02153,Arts,BA Economics,1
+STU02176,Science,BSc Environmental Science,1
+STU02175,Business,BBA Business Management,1
+STU02173,Arts,BA Psychology,1
+STU02171,Computing,BSc Computer Science,1
+STU02168,Arts,BA Economics,1
+STU02167,Business,BSc Accounting and Finance,1
+STU02166,Arts,BA Psychology,1
+STU02157,Engineering,BEng Mechanical Engineering,1
+STU02156,Engineering,BEng Mechanical Engineering,1
+STU02144,Science,BSc Biological Science,1
+STU02194,Business,BBA Business Management,1
+STU02142,Arts,BA Economics,1
+STU02137,Engineering,BEng Electrical Engineering,1
+STU02133,Engineering,BEng Electrical Engineering,1
+STU02126,Business,BBA Business Management,1
+STU02120,Science,BSc Environmental Science,1
+STU02117,Arts,BA Psychology,1
+STU02114,Arts,BA Psychology,1
+STU02106,Business,BBA Business Management,1
+STU02103,Computing,BSc Data Analytics,1
+STU02191,Business,BSc Accounting and Finance,1
+STU02195,Science,BSc Biological Science,1
+STU02255,Business,BBA Business Management,1
+STU02230,Arts,BA Psychology,1
+STU02253,Business,BBA Business Management,1
+STU02249,Computing,BSc Data Analytics,1
+STU02245,Science,BSc Environmental Science,1
+STU02242,Science,BSc Biological Science,1
+STU02239,Engineering,BEng Mechanical Engineering,1
+STU02238,Business,BBA Business Management,1
+STU02235,Engineering,BEng Electrical Engineering,1
+STU02232,Computing,BSc Computer Science,1
+STU02231,Science,BSc Biological Science,1
+STU02229,Business,BBA Business Management,1
+STU02196,Arts,BA Economics,1
+STU02221,Arts,BA Psychology,1
+STU02219,Business,BBA Business Management,1
+STU02218,Arts,BA Psychology,1
+STU02215,Computing,BSc Data Analytics,1
+STU02212,Science,BSc Environmental Science,1
+STU02211,Science,BSc Biological Science,1
+STU02208,Arts,BA Economics,1
+STU02199,Engineering,BEng Electrical Engineering,1
+STU02198,Arts,BA Economics,1
+STU02405,Business,BSc Accounting and Finance,1
+STU02407,Business,BSc Accounting and Finance,1
+STU01441,Science,BSc Environmental Science,1
+STU02409,Engineering,BEng Mechanical Engineering,1
+STU02633,Arts,BA Psychology,1
+STU02632,Science,BSc Biological Science,1
+STU02628,Computing,BSc Computer Science,1
+STU02620,Arts,BA Psychology,1
+STU02612,Arts,BA Psychology,1
+STU02605,Science,BSc Environmental Science,1
+STU02599,Arts,BA Psychology,1
+STU02597,Engineering,BEng Electrical Engineering,1
+STU02593,Engineering,BEng Electrical Engineering,1
+STU02592,Business,BSc Accounting and Finance,1
+STU02585,Business,BSc Accounting and Finance,1
+STU02584,Science,BSc Biological Science,1
+STU02578,Engineering,BEng Mechanical Engineering,1
+STU02577,Business,BBA Business Management,1
+STU02574,Business,BSc Accounting and Finance,1
+STU02569,Business,BSc Accounting and Finance,1
+STU02568,Science,BSc Biological Science,1
+STU02566,Engineering,BEng Mechanical Engineering,1
+STU02561,Engineering,BEng Electrical Engineering,1
+STU02557,Science,BSc Environmental Science,1
+STU02556,Computing,BSc Data Analytics,1
+STU02640,Arts,BA Economics,1
+STU02644,Engineering,BEng Mechanical Engineering,1
+STU02645,Engineering,BEng Mechanical Engineering,1
+STU02683,Business,BSc Accounting and Finance,1
+STU02728,Computing,BSc Computer Science,1
+STU02719,Engineering,BEng Electrical Engineering,1
+STU02704,Arts,BA Economics,1
+STU02700,Computing,BSc Data Analytics,1
+STU02699,Computing,BSc Data Analytics,1
+STU02693,Arts,BA Psychology,1
+STU02687,Business,BBA Business Management,1
+STU02685,Engineering,BEng Electrical Engineering,1
+STU02684,Arts,BA Economics,1
+STU02680,Business,BSc Accounting and Finance,1
+STU02646,Computing,BSc Computer Science,1
+STU02679,Engineering,BEng Electrical Engineering,1
+STU02676,Engineering,BEng Electrical Engineering,1
+STU02675,Arts,BA Psychology,1
+STU02672,Arts,BA Economics,1
+STU02669,Computing,BSc Computer Science,1
+STU02657,Computing,BSc Computer Science,1
+STU02656,Engineering,BEng Electrical Engineering,1
+STU02651,Arts,BA Economics,1
+STU02648,Science,BSc Environmental Science,1
+STU02552,Business,BSc Accounting and Finance,1
+STU02551,Science,BSc Biological Science,1
+STU02548,Engineering,BEng Electrical Engineering,1
+STU02441,Business,BSc Accounting and Finance,1
+STU02474,Business,BBA Business Management,1
+STU02469,Computing,BSc Computer Science,1
+STU02467,Business,BSc Accounting and Finance,1
+STU02466,Computing,BSc Data Analytics,1
+STU02460,Computing,BSc Computer Science,1
+STU02458,Arts,BA Psychology,1
+STU02448,Science,BSc Biological Science,1
+STU02447,Science,BSc Environmental Science,1
+STU02445,Engineering,BEng Electrical Engineering,1
+STU02434,Business,BSc Accounting and Finance,1
+STU02478,Computing,BSc Data Analytics,1
+STU02432,Engineering,BEng Electrical Engineering,1
+STU02431,Computing,BSc Data Analytics,1
+STU02430,Business,BBA Business Management,1
+STU02425,Business,BSc Accounting and Finance,1
+STU02421,Business,BBA Business Management,1
+STU02419,Business,BBA Business Management,1
+STU02417,Science,BSc Biological Science,1
+STU02415,Business,BSc Accounting and Finance,1
+STU02412,Computing,BSc Computer Science,1
+STU02477,Engineering,BEng Electrical Engineering,1
+STU02480,Computing,BSc Data Analytics,1
+STU02547,Science,BSc Environmental Science,1
+STU02522,Computing,BSc Computer Science,1
+STU02543,Arts,BA Psychology,1
+STU02539,Engineering,BEng Electrical Engineering,1
+STU02538,Engineering,BEng Mechanical Engineering,1
+STU02537,Business,BSc Accounting and Finance,1
+STU02534,Computing,BSc Data Analytics,1
+STU02533,Arts,BA Psychology,1
+STU00003,Science,BSc Biological Science,1
+STU02531,Arts,BA Psychology,1
+STU02529,Computing,BSc Computer Science,1
+STU02513,Arts,BA Psychology,1
+STU02484,Business,BSc Accounting and Finance,1
+STU02512,Arts,BA Economics,1
+STU02510,Computing,BSc Data Analytics,1
+STU02507,Engineering,BEng Mechanical Engineering,1
+STU02506,Computing,BSc Data Analytics,1
+STU02499,Computing,BSc Computer Science,1
+STU02497,Arts,BA Economics,1
+STU02494,Science,BSc Biological Science,1
+STU02491,Business,BSc Accounting and Finance,1
+STU02490,Business,BSc Accounting and Finance,1
+STU02102,Science,BSc Biological Science,1
+STU02091,Arts,BA Economics,1
+STU02089,Business,BSc Accounting and Finance,1
+STU02087,Science,BSc Environmental Science,1
+STU01653,Computing,BSc Computer Science,1
+STU01652,Computing,BSc Computer Science,1
+STU01651,Computing,BSc Data Analytics,1
+STU01650,Arts,BA Economics,1
+STU01646,Business,BBA Business Management,1
+STU01644,Engineering,BEng Electrical Engineering,1
+STU01643,Engineering,BEng Mechanical Engineering,1
+STU01641,Science,BSc Environmental Science,1
+STU01640,Business,BBA Business Management,1
+STU01619,Computing,BSc Data Analytics,1
+STU01618,Engineering,BEng Electrical Engineering,1
+STU01616,Computing,BSc Data Analytics,1
+STU01615,Computing,BSc Computer Science,1
+STU01613,Science,BSc Biological Science,1
+STU01610,Computing,BSc Data Analytics,1
+STU01608,Engineering,BEng Electrical Engineering,1
+STU01604,Business,BSc Accounting and Finance,1
+STU01601,Business,BSc Accounting and Finance,1
+STU01599,Arts,BA Economics,1
+STU01595,Science,BSc Environmental Science,1
+STU01590,Computing,BSc Computer Science,1
+STU01654,Engineering,BEng Electrical Engineering,1
+STU01660,Business,BBA Business Management,1
+STU01663,Computing,BSc Data Analytics,1
+STU01712,Engineering,BEng Mechanical Engineering,1
+STU01736,Science,BSc Environmental Science,1
+STU01733,Science,BSc Biological Science,1
+STU01728,Engineering,BEng Electrical Engineering,1
+STU01724,Science,BSc Environmental Science,1
+STU01723,Science,BSc Biological Science,1
+STU01722,Science,BSc Environmental Science,1
+STU01721,Computing,BSc Computer Science,1
+STU01719,Engineering,BEng Mechanical Engineering,1
+STU01713,Arts,BA Economics,1
+STU01711,Business,BSc Accounting and Finance,1
+STU01674,Science,BSc Environmental Science,1
+STU01703,Science,BSc Biological Science,1
+STU01700,Arts,BA Psychology,1
+STU01698,Computing,BSc Data Analytics,1
+STU01697,Engineering,BEng Mechanical Engineering,1
+STU01690,Computing,BSc Computer Science,1
+STU01689,Arts,BA Psychology,1
+STU01681,Arts,BA Psychology,1
+STU01678,Engineering,BEng Mechanical Engineering,1
+STU01677,Computing,BSc Data Analytics,1
+STU01589,Arts,BA Economics,1
+STU01587,Arts,BA Economics,1
+STU01585,Science,BSc Biological Science,1
+STU01479,Business,BBA Business Management,1
+STU01511,Business,BSc Accounting and Finance,1
+STU01510,Science,BSc Biological Science,1
+STU01509,Arts,BA Economics,1
+STU01500,Arts,BA Economics,1
+STU01496,Engineering,BEng Mechanical Engineering,1
+STU01495,Engineering,BEng Mechanical Engineering,1
+STU01492,Engineering,BEng Mechanical Engineering,1
+STU01486,Arts,BA Economics,1
+STU01483,Business,BBA Business Management,1
+STU01476,Business,BSc Accounting and Finance,1
+STU01514,Business,BSc Accounting and Finance,1
+STU01473,Engineering,BEng Mechanical Engineering,1
+STU01472,Science,BSc Biological Science,1
+STU01467,Science,BSc Biological Science,1
+STU01466,Computing,BSc Data Analytics,1
+STU01464,Computing,BSc Computer Science,1
+STU01461,Science,BSc Environmental Science,1
+STU01456,Computing,BSc Computer Science,1
+STU01454,Business,BBA Business Management,1
+STU01453,Computing,BSc Computer Science,1
+STU01512,Business,BBA Business Management,1
+STU01516,Arts,BA Psychology,1
+STU01584,Engineering,BEng Mechanical Engineering,1
+STU01542,Business,BBA Business Management,1
+STU01577,Engineering,BEng Electrical Engineering,1
+STU01574,Arts,BA Economics,1
+STU01566,Engineering,BEng Mechanical Engineering,1
+STU01565,Engineering,BEng Electrical Engineering,1
+STU01564,Arts,BA Psychology,1
+STU01563,Business,BBA Business Management,1
+STU01561,Business,BBA Business Management,1
+STU01550,Computing,BSc Computer Science,1
+STU01543,Computing,BSc Computer Science,1
+STU01540,Science,BSc Biological Science,1
+STU01521,Arts,BA Economics,1
+STU01539,Science,BSc Environmental Science,1
+STU01538,Computing,BSc Data Analytics,1
+STU01537,Computing,BSc Data Analytics,1
+STU01536,Computing,BSc Computer Science,1
+STU01532,Computing,BSc Computer Science,1
+STU01531,Computing,BSc Computer Science,1
+STU01530,Arts,BA Psychology,1
+STU01529,Computing,BSc Computer Science,1
+STU01523,Computing,BSc Data Analytics,1
+STU01737,Engineering,BEng Electrical Engineering,1
+STU01739,Computing,BSc Computer Science,1
+STU01746,Arts,BA Psychology,1
+STU01965,Arts,BA Economics,1
+STU02004,Engineering,BEng Mechanical Engineering,1
+STU02003,Business,BSc Accounting and Finance,1
+STU01999,Business,BBA Business Management,1
+STU01997,Engineering,BEng Electrical Engineering,1
+STU01993,Business,BBA Business Management,1
+STU01988,Business,BBA Business Management,1
+STU01978,Business,BSc Accounting and Finance,1
+STU01972,Arts,BA Psychology,1
+STU01968,Engineering,BEng Mechanical Engineering,1
+STU01964,Arts,BA Economics,1
+STU02021,Business,BSc Accounting and Finance,1
+STU01953,Computing,BSc Computer Science,1
+STU01951,Arts,BA Psychology,1
+STU01949,Computing,BSc Computer Science,1
+STU01947,Computing,BSc Data Analytics,1
+STU01944,Computing,BSc Computer Science,1
+STU01943,Arts,BA Economics,1
+STU01942,Business,BBA Business Management,1
+STU01940,Business,BBA Business Management,1
+STU01939,Arts,BA Psychology,1
+STU02011,Engineering,BEng Mechanical Engineering,1
+STU02023,Science,BSc Biological Science,1
+STU01929,Computing,BSc Data Analytics,1
+STU02059,Business,BSc Accounting and Finance,1
+STU02083,Business,BSc Accounting and Finance,1
+STU02080,Computing,BSc Data Analytics,1
+STU02079,Business,BBA Business Management,1
+STU02077,Engineering,BEng Mechanical Engineering,1
+STU02072,Science,BSc Biological Science,1
+STU02068,Arts,BA Psychology,1
+STU02066,Engineering,BEng Electrical Engineering,1
+STU02065,Engineering,BEng Electrical Engineering,1
+STU02064,Science,BSc Environmental Science,1
+STU02057,Science,BSc Environmental Science,1
+STU02025,Computing,BSc Computer Science,1
+STU02054,Arts,BA Psychology,1
+STU02053,Business,BSc Accounting and Finance,1
+STU02052,Business,BSc Accounting and Finance,1
+STU02050,Science,BSc Biological Science,1
+STU02048,Engineering,BEng Electrical Engineering,1
+STU02044,Science,BSc Environmental Science,1
+STU02040,Engineering,BEng Mechanical Engineering,1
+STU02033,Computing,BSc Computer Science,1
+STU02030,Business,BSc Accounting and Finance,1
+STU01930,Arts,BA Psychology,1
+STU01926,Computing,BSc Data Analytics,1
+STU01748,Business,BSc Accounting and Finance,1
+STU01794,Business,BBA Business Management,1
+STU01831,Business,BSc Accounting and Finance,1
+STU01829,Science,BSc Biological Science,1
+STU01823,Business,BSc Accounting and Finance,1
+STU01818,Business,BBA Business Management,1
+STU01806,Computing,BSc Computer Science,1
+STU01804,Business,BBA Business Management,1
+STU01799,Engineering,BEng Mechanical Engineering,1
+STU01797,Arts,BA Psychology,1
+STU01795,Engineering,BEng Mechanical Engineering,1
+STU01791,Engineering,BEng Electrical Engineering,1
+STU01837,Arts,BA Psychology,1
+STU01790,Science,BSc Environmental Science,1
+STU01785,Science,BSc Environmental Science,1
+STU01781,Computing,BSc Computer Science,1
+STU01768,Engineering,BEng Mechanical Engineering,1
+STU01763,Computing,BSc Computer Science,1
+STU01752,Arts,BA Economics,1
+STU01751,Arts,BA Psychology,1
+STU01750,Science,BSc Environmental Science,1
+STU01749,Arts,BA Economics,1
+STU01833,Engineering,BEng Electrical Engineering,1
+STU01839,Business,BBA Business Management,1
+STU01924,Engineering,BEng Mechanical Engineering,1
+STU01884,Arts,BA Economics,1
+STU01921,Business,BSc Accounting and Finance,1
+STU01917,Business,BBA Business Management,1
+STU01913,Computing,BSc Computer Science,1
+STU01911,Computing,BSc Computer Science,1
+STU01901,Engineering,BEng Electrical Engineering,1
+STU01900,Business,BSc Accounting and Finance,1
+STU01891,Computing,BSc Data Analytics,1
+STU01890,Engineering,BEng Mechanical Engineering,1
+STU01889,Computing,BSc Computer Science,1
+STU01883,Computing,BSc Data Analytics,1
+STU01841,Engineering,BEng Mechanical Engineering,1
+STU01875,Engineering,BEng Mechanical Engineering,1
+STU01873,Science,BSc Biological Science,1
+STU01870,Science,BSc Environmental Science,1
+STU01868,Science,BSc Environmental Science,1
+STU01865,Arts,BA Economics,1
+STU01861,Science,BSc Environmental Science,1
+STU01854,Computing,BSc Data Analytics,1
+STU01850,Computing,BSc Data Analytics,1
+STU01844,Arts,BA Economics,1
+STU05000,Engineering,BEng Mechanical Engineering,1
