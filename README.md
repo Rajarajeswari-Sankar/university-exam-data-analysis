@@ -81,7 +81,7 @@ EUR 72,414 simulated remuneration.
 - Student-level clashes (same cohort, two exams at once) not yet checked.
 
 ## Repository
-- `notebooks/` profiling and validation
+- `notebooks/` profiling, validation, cleaning, arrears and the simulated evaluator table
 - `outputs/` cleaned data, arrear list, summaries, chart
 - `data/raw/` original synthetic files
 
