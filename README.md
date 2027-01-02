@@ -8,13 +8,18 @@ Arts, Science and Medicine faculties).
 > injected errors. Findings describe the pipeline, not a real student population.
 > The evaluator and remuneration table is **simulated** by my own code.
 
+**In short:** my own validation rules caught all 400 injected errors with no
+false positives, plus 5 scheduling breaches the answer key missed. I also found
+and fixed a join bug (non-unique `Course_ID`) by reconciling totals.
+
 ## Dataset
 5,000 students | 150 courses | 25,000 enrolments | 25,050 raw results |
 12 venues | 150 exam sessions
 
 ## What I did
 1. **Profiled** all files and checked keys and relationships.
-2. **Validated results** with my own rules, before looking at the answer key:
+2. **Validated results** with my own rules, designed from the raw data and
+   data dictionary (the answer key was used only to score them afterwards):
    - duplicate records
    - missing marks (excluding legitimate absences)
    - marks outside 0-100
@@ -35,6 +40,8 @@ Arts, Science and Medicine faculties).
 | Venue double-booking | 1 |
 | Capacity breaches | 6 (1 in the key, 5 additional) |
 
+![Department summary](outputs/department_summary.png)
+
 ## Findings
 - 612 blank marks were legitimate absences (grade AB), not errors. Counting
   them would have produced 612 false positives.
@@ -50,12 +57,18 @@ Arts, Science and Medicine faculties).
   total. Pending results are excluded because they are undecided.
 - Overall pass rate is 94.5%. Department rates range from 94.2% to 94.8%;
   this is a feature of the synthetic data, not a real difference.
+- I compared my cleaned data with the supplied clean file. The only
+  differences are the 100 out-of-range results, which I hold as Pending
+  rather than restoring a value.
 
 ## Decisions
-- Missing marks are kept as **Pending**, not imputed.
-- Out-of-range marks are set to Pending until verified at source, so the
-  cleaned data has 250 Pending results (150 missing + 100 out of range).
+- Missing marks are kept as **Pending**, not imputed. Their blank grades are
+  labelled `Pending`, as the data dictionary specifies.
+- Out-of-range marks (105 or -5) are set to Pending until verified at source,
+  so Pending rises from 150 to 250 in the cleaned data.
+- Out-of-range results are excluded from arrears and pass rates until verified.
 - Grades are recomputed from marks where they disagree.
+- Exact duplicate records are dropped.
 
 ## Simulated evaluator table
 Evaluators, workloads and the rate of EUR 3 per paper are invented. It shows
@@ -71,6 +84,13 @@ EUR 72,414 simulated remuneration.
 - `notebooks/` profiling and validation
 - `outputs/` cleaned data, arrear list, summaries, chart
 - `data/raw/` original synthetic files
+
+## How to run
+1. Clone the repo and install: `pip install pandas matplotlib jupyter`
+2. Start Jupyter from the project folder: `jupyter notebook`
+3. Open `notebooks/02_validation.ipynb` and choose Kernel, then Restart & Run All.
+   
+Outputs are written to `outputs/`.
 
 **Tools:** Python (pandas, matplotlib), Jupyter, Git
 
